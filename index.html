@@ -57,7 +57,7 @@ nav a.cta{background:var(--ink);color:#fff;padding:7px 18px}
 .eyebrow{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.22em;font-family:Inter,"Noto Sans JP";color:var(--sub);border-bottom:1px solid var(--hair);padding-bottom:14px}
 h1.hl{font-weight:900;font-size:clamp(38px,7.2vw,88px);line-height:1.32;letter-spacing:.01em;padding-top:.95em;margin-top:8px}
 h1 .l1,h1 .l2{display:block;position:relative}
-h1 .ins{position:absolute;left:52%;bottom:74%;transform:translateX(-50%) rotate(-3deg);font-size:.58em;white-space:nowrap;line-height:1;letter-spacing:.04em}
+h1 .ins{position:absolute;left:46%;bottom:72%;transform-origin:left bottom;transform:translateX(-50%) rotate(-9deg);font-size:.58em;white-space:nowrap;line-height:1;letter-spacing:.04em}
 .sp{display:none}
 .hero .lead{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-top:46px;padding-bottom:64px;border-bottom:1.5px solid var(--ink)}
 .hero .lead p{max-width:600px;font-size:16.5px;color:#262626}
@@ -83,7 +83,7 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .slip:last-child{border-right:0}
 .slip .k{font-size:12px;letter-spacing:.12em;color:var(--sub);display:flex;justify-content:space-between}
 .slip .b{margin-top:56px;font-size:19px;font-weight:700;line-height:1.6}
-.slip .a{font-size:22px;line-height:1.5;margin-top:8px}
+.slip .a{font-size:22px;line-height:1.28;margin-top:2px}
 .slip .n{position:absolute;left:28px;right:28px;bottom:26px;font-size:13px;color:var(--sub);line-height:1.8;border-top:1px dashed var(--hair);padding-top:12px}
 .slip .loopw{position:relative;display:inline-block}
 .slip .loopw svg{position:absolute;left:-10%;top:-28%;width:120%;height:156%}
@@ -110,7 +110,7 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .about .body{display:grid;grid-template-columns:200px 1fr 1fr;gap:40px}
 .about .body p{color:#d8d8d8;line-height:2.05}
 .about .body p+p{margin-top:18px}
-.av{align-self:start;margin:0}
+.av{align-self:start;margin:.55em 0 0;font-size:14.5px}
 .av img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .av figcaption{font-size:12.5px;color:#a8a8a8;margin-top:10px;letter-spacing:.04em}
 .tl{border-top:1px solid #444}
@@ -187,6 +187,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .pt td.y{font-size:min(28px,3.8vh)}
  .about .body{align-items:start}
  .av{max-width:200px}
+ .tl{margin-top:.55em}
  .routes a{min-height:min(230px,30vh)}
  .about .body p{line-height:1.9}
 }
@@ -199,11 +200,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 }
 @media (min-width:861px) and (max-height:760px){
  section.s,.hero{padding:2.4vh 0}
- .sh{margin-bottom:2.6vh;gap:24px}
+ .sh{margin-bottom:2.6vh}
  .sh p{font-size:14px;line-height:1.75}
  .slip{padding:2.6vh 22px}
  .slip .b{margin-top:2.6vh;font-size:17px}
- .slip .a{font-size:20px}
+ .slip .a{font-size:20px;line-height:1.28}
  .slip .n{margin-top:2.4vh;font-size:12.5px;padding-top:1.2vh}
  .wk .shot img{max-height:24vh}
  .wt{margin-top:1.6vh}.wt .no{font-size:30px}.wt h3{font-size:19px}
@@ -215,7 +216,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .talk b{font-size:15.5px}.talk span{font-size:13px}
  .about .body p{font-size:14.5px;line-height:1.8}
  .about .body p+p{margin-top:1.4vh}
- .av{max-width:170px}
+ .av{max-width:200px}
+ .tl{margin-top:.55em}
  .tl div{padding:1.4vh 0}
  .routes a{min-height:0;padding:2.6vh 22px}
  .routes b{font-size:19px;margin:1vh 0}
