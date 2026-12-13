@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>森川悠介｜伝わる言葉からつくるホームページ制作</title>
 <meta name="description" content="中小企業のコーポレートサイトから、個人で営むお店のホームページまで。見た目を整える前に、一番の強みを聞き出し、伝わる言葉にするところから始めます。Web制作・森川悠介。">
@@ -11,7 +12,7 @@
 <meta property="og:url" content="https://morikawayusuke-web.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Yomogi&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Yuji+Syuku&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#0d0d0d;--paper:#fff;--sub:#6a6a6a;--hair:#dcdcdc;--pen:#c62a20;--w:1160px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -22,15 +23,25 @@ img{display:block;max-width:100%}
 .wrap{width:min(var(--w),calc(100% - 48px));margin:0 auto}
 .num{font-family:Inter,sans-serif}
 /* red pencil */
-.pencil{color:var(--pen);font-family:"Yomogi","Klee One",cursive;font-weight:400;-webkit-mask-image:url(img/grain.png);mask-image:url(img/grain.png);-webkit-mask-size:160px;mask-size:160px}
+.pencil{color:var(--pen);font-family:"Yuji Syuku","Noto Serif JP",serif;font-weight:400;-webkit-mask-image:url(img/grain.png);mask-image:url(img/grain.png);-webkit-mask-size:160px;mask-size:160px}
 svg.pen{overflow:visible;-webkit-mask-image:url(img/grain.png);mask-image:url(img/grain.png);-webkit-mask-size:160px;mask-size:160px}
 svg.pen path{fill:none;stroke:var(--pen);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .del{position:relative;display:inline-block}
 .del>svg.strike{position:absolute;left:-3%;width:106%;top:46%;height:.26em}
 h1 svg.pen path{stroke-width:6.5}
-h1 .note svg.pen path{stroke-width:3.2}
 .slip svg.pen path{stroke-width:3.2}
 .pencil,svg.pen{opacity:.92}
+
+body{word-break:auto-phrase}
+.bp{word-break:keep-all;overflow-wrap:anywhere}
+.js .anim svg.pen path{stroke-dasharray:1;stroke-dashoffset:1}
+.js .anim.on svg.pen path{animation:mkdraw .6s cubic-bezier(.55,.05,.35,1) forwards;animation-delay:var(--d,.15s)}
+.js .anim .write .ch{display:inline-block;clip-path:inset(-30% 100% -30% -5%)}
+.js .anim.on .write .ch{animation:mkwrite .2s linear forwards;animation-delay:calc(var(--w,.8s) + var(--i)*.15s)}
+@keyframes mkdraw{to{stroke-dashoffset:0}}
+@keyframes mkwrite{to{clip-path:inset(-30% -5% -30% -5%)}}
+h1.anim{--d:.55s;--w:1.25s}
+@media (prefers-reduced-motion:reduce){.js .anim svg.pen path{stroke-dashoffset:0!important;animation:none!important}.js .anim .write .ch{clip-path:none!important;animation:none!important}}
 /* header */
 header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1.5px solid var(--ink)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
@@ -46,8 +57,6 @@ nav a.cta{background:var(--ink);color:#fff;padding:7px 18px}
 h1.hl{font-weight:900;font-size:clamp(38px,7.2vw,88px);line-height:1.32;letter-spacing:.01em;padding-top:.95em;margin-top:8px}
 h1 .l1,h1 .l2{display:block;position:relative}
 h1 .ins{position:absolute;left:52%;bottom:74%;transform:translateX(-50%) rotate(-5deg);font-size:.66em;white-space:nowrap;line-height:1;letter-spacing:.04em}
-h1 .note{display:inline-block;position:relative;font-size:.36em;line-height:1.2;vertical-align:.9em;margin-left:.9em;transform:rotate(-4deg);letter-spacing:.04em}
-h1 .note svg{position:absolute;right:100%;bottom:55%;width:6.4em;height:3.2em;margin-right:.1em}
 .sp{display:none}
 .hero .lead{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-top:46px;padding-bottom:64px;border-bottom:1.5px solid var(--ink)}
 .hero .lead p{max-width:600px;font-size:16.5px;color:#262626}
@@ -151,10 +160,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  nav a:not(.cta){display:none}
  .sp{display:inline}
  h1.hl{font-size:clamp(30px,10vw,60px);padding-top:1.1em}
- .eyebrow span:last-child{display:none}
- h1 .note{display:block;margin:1.2em 0 0 .2em;font-size:.42em}
- h1 .note svg{right:auto;left:.4em;bottom:100%;width:2.2em;height:1.9em;transform:scaleX(-1) rotate(10deg)}
- .hero .lead{grid-template-columns:1fr;gap:28px}
+ .eyebrow>span:last-child,.pcx{display:none}
+   .hero .lead{grid-template-columns:1fr;gap:28px}
  .idx{grid-template-columns:repeat(3,1fr)}
  .idx a{padding-left:10px}
  .idx a:nth-child(n+4){display:none}
@@ -187,32 +194,32 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div></header>
 
 <section class="hero" id="top"><div class="wrap">
- <div class="eyebrow"><span>MORIKAWA YUSUKE — WEB DESIGN &amp; WORDS</span><span>中小企業・個人店</span></div>
- <h1 class="hl" aria-label="伝わるホームページを、つくります。">
-  <span class="l1"><span class="del">きれいな<svg class="pen strike" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M1.0 14.7 Q20.8 15.1 30.5 15.0 Q40.3 14.9 50.5 14.5 Q60.8 14.1 70.6 13.6 Q80.4 13.2 90.0 13.0 Q99.6 12.9 109.7 12.1 Q119.9 11.3 129.5 10.6 Q139.1 10.0 149.3 9.7 Q159.4 9.4 169.5 9.3 Q179.6 9.1 189.5 9.5 L199.4 10.0 M5.0 17.9 Q24.0 17.9 33.6 17.9 Q43.3 18.0 52.9 17.6 Q62.5 17.2 72.1 17.2 Q81.8 17.2 91.2 16.3 Q100.7 15.4 110.3 15.2 Q120.0 15.0 129.5 14.1 Q139.1 13.2 148.6 12.9 Q158.0 12.5 167.6 12.7 Q177.2 12.9 186.5 12.5 L195.8 12.2"/></svg><span class="ins pencil" aria-hidden="true">伝わる</span></span><br class="sp">ホームページを、</span>
-  <span class="l2">つくります。<span class="note" aria-hidden="true"><svg class="pen" viewBox="0 0 120 90" preserveAspectRatio="none"><path d="M116.3 84.7 Q99.6 79.9 89.9 74.8 Q80.1 69.7 69.0 62.7 Q57.8 55.7 47.8 47.9 Q37.8 40.2 29.7 32.0 Q21.7 23.8 16.1 16.5 L10.4 9.2 M9.1 30.2 Q8.8 19.7 9.6 14.7 Q10.3 9.7 15.0 9.3 Q19.7 8.9 24.9 8.8 L30.2 8.6"/></svg><span class="pencil">きれい、は前提。</span></span></span>
+ <div class="eyebrow"><span>MORIKAWA YUSUKE — WEB DESIGN<span class="pcx"> &amp; WORDS</span></span><span>中小企業・個人店</span></div>
+ <h1 class="hl anim" aria-label="伝わるホームページを、つくります。">
+  <span class="l1"><span class="del">きれいな<svg class="pen strike" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1.0 14.7 Q20.8 15.1 30.5 15.0 Q40.3 14.9 50.5 14.5 Q60.8 14.1 70.6 13.6 Q80.4 13.2 90.0 13.0 Q99.6 12.9 109.7 12.1 Q119.9 11.3 129.5 10.6 Q139.1 10.0 149.3 9.7 Q159.4 9.4 169.5 9.3 Q179.6 9.1 189.5 9.5 L199.4 10.0 M5.0 17.9 Q24.0 17.9 33.6 17.9 Q43.3 18.0 52.9 17.6 Q62.5 17.2 72.1 17.2 Q81.8 17.2 91.2 16.3 Q100.7 15.4 110.3 15.2 Q120.0 15.0 129.5 14.1 Q139.1 13.2 148.6 12.9 Q158.0 12.5 167.6 12.7 Q177.2 12.9 186.5 12.5 L195.8 12.2"/></svg><span class="ins pencil write" aria-hidden="true">伝わる</span></span><br class="sp">ホームページを、</span>
+  <span class="l2">つくります。</span>
  </h1>
  <div class="lead">
-  <p>中小企業のコーポレートサイトから、個人で営むお店のホームページまで。見た目を整える前に、あなたの会社やお店の「一番の強み」を聞き出して、伝わる言葉にするところから始めます。</p>
+  <p class="bp">中小企業の<wbr>コーポレートサイトから、<wbr>個人で<wbr>営む<wbr>お店の<wbr>ホームページまで。<wbr>見た目を<wbr>整える<wbr>前に、<wbr>あなたの<wbr>会社や<wbr>お店の<wbr>「一番の<wbr>強み」を<wbr>聞き出して、<wbr>伝わる<wbr>言葉に<wbr>する<wbr>ところから<wbr>始めます。</p>
   <div class="btns"><a class="btn fill" href="#works">見本を見る　→</a><a class="btn" href="#contact">相談する</a></div>
  </div>
  <div class="idx"><a href="#words"><i>01</i>言葉から</a><a href="#works"><i>02</i>見本</a><a href="#about"><i>03</i>私について</a><a href="#price"><i>04</i>料金</a><a href="#contact"><i>05</i>ご相談</a></div>
 </div></section>
 
 <section class="s" id="words"><div class="wrap">
- <div class="sh"><div class="k"><b>01</b>FROM WORDS</div><div><h2>デザインの前に、<br>言葉に赤を入れる。</h2><p>見た目を整えるだけなら、いまは誰にでもできます。けれど「結局なにが強みなのか」が伝わらないページは、どれだけきれいでも素通りされてしまいます。だから私は、お話を聞いて、言葉に赤を入れるところから始めます。</p></div></div>
+ <div class="sh"><div class="k"><b>01</b>FROM WORDS</div><div><h2>デザインの前に、<br>言葉に赤を入れる。</h2><p class="bp">見た目を<wbr>整えるだけなら、<wbr>いまは<wbr>誰にでも<wbr>できます。<wbr>けれど<wbr>「結局<wbr>なにが<wbr>強みなのか」が<wbr>伝わらない<wbr>ページは、<wbr>どれだけ<wbr>きれいでも<wbr>素通りされて<wbr>しまいます。<wbr>だから私は、<wbr>お話を<wbr>聞いて、<wbr>言葉に<wbr>赤を<wbr>入れる<wbr>ところから<wbr>始めます。</p></div></div>
  <div class="slips">
-  <div class="slip"><div class="k"><span>製造メーカー</span><span>見本</span></div>
-   <div class="b"><span class="del">金属加工・製缶・組立なら当社へ。<svg class="pen strike" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M1.4 13.4 Q29.4 13.4 43.6 13.4 Q57.8 13.5 72.0 13.1 Q86.2 12.7 100.2 12.3 Q114.1 12.0 128.2 11.1 Q142.2 10.3 156.5 10.0 Q170.8 9.6 184.8 10.2 L198.7 10.7 M4.0 16.6 Q31.7 16.6 45.5 16.6 Q59.2 16.5 73.2 15.8 Q87.2 15.1 100.7 15.0 Q114.2 14.9 127.9 14.1 Q141.6 13.4 155.8 13.5 Q169.9 13.6 183.5 13.3 L197.0 13.0"/></svg></span></div>
-   <div class="a pencil">構想をカタチにする設計力。</div>
+  <div class="slip anim"><div class="k"><span>製造メーカー</span><span>見本</span></div>
+   <div class="b"><span class="del">金属加工・製缶・組立なら当社へ。<svg class="pen strike" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1.4 13.4 Q29.4 13.4 43.6 13.4 Q57.8 13.5 72.0 13.1 Q86.2 12.7 100.2 12.3 Q114.1 12.0 128.2 11.1 Q142.2 10.3 156.5 10.0 Q170.8 9.6 184.8 10.2 L198.7 10.7 M4.0 16.6 Q31.7 16.6 45.5 16.6 Q59.2 16.5 73.2 15.8 Q87.2 15.1 100.7 15.0 Q114.2 14.9 127.9 14.1 Q141.6 13.4 155.8 13.5 Q169.9 13.6 183.5 13.3 L197.0 13.0"/></svg></span></div>
+   <div class="a pencil write">構想をカタチにする設計力。</div>
    <div class="n">作業の一覧ではなく、「設計から組立まで一社で」という強みを一言に。</div></div>
-  <div class="slip"><div class="k"><span>古書店</span><span>見本</span></div>
-   <div class="b"><span class="del">古本の販売・買取をしています。<svg class="pen strike" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M1.4 13.4 Q29.4 13.4 43.6 13.4 Q57.8 13.5 72.0 13.1 Q86.2 12.7 100.2 12.3 Q114.1 12.0 128.2 11.1 Q142.2 10.3 156.5 10.0 Q170.8 9.6 184.8 10.2 L198.7 10.7 M4.0 16.6 Q31.7 16.6 45.5 16.6 Q59.2 16.5 73.2 15.8 Q87.2 15.1 100.7 15.0 Q114.2 14.9 127.9 14.1 Q141.6 13.4 155.8 13.5 Q169.9 13.6 183.5 13.3 L197.0 13.0"/></svg></span></div>
-   <div class="a pencil">探していない本に、<br>会いにきてください。</div>
+  <div class="slip anim"><div class="k"><span>古書店</span><span>見本</span></div>
+   <div class="b"><span class="del">古本の販売・買取をしています。<svg class="pen strike" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1.4 13.4 Q29.4 13.4 43.6 13.4 Q57.8 13.5 72.0 13.1 Q86.2 12.7 100.2 12.3 Q114.1 12.0 128.2 11.1 Q142.2 10.3 156.5 10.0 Q170.8 9.6 184.8 10.2 L198.7 10.7 M4.0 16.6 Q31.7 16.6 45.5 16.6 Q59.2 16.5 73.2 15.8 Q87.2 15.1 100.7 15.0 Q114.2 14.9 127.9 14.1 Q141.6 13.4 155.8 13.5 Q169.9 13.6 183.5 13.3 L197.0 13.0"/></svg></span></div>
+   <div class="a pencil write">探していない本に、<br>会いにきてください。</div>
    <div class="n">品ぞろえではなく、「思いがけない一冊に出会う店」という体験を言葉に。</div></div>
-  <div class="slip"><div class="k"><span>あなたの会社・お店</span><span>これから</span></div>
-   <div class="b">わが社の強みは、<span class="loopw">うまく言えません。<svg class="pen" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M183.7 55.8 Q170.5 63.3 160.7 65.7 Q151.0 68.0 138.8 70.6 Q126.5 73.1 115.0 73.5 Q103.4 73.8 90.0 72.9 Q76.5 71.9 65.3 70.4 Q54.1 68.9 44.4 67.3 Q34.7 65.6 25.9 61.3 Q17.1 57.0 12.9 53.5 Q8.8 50.0 6.9 45.2 Q4.9 40.3 5.3 35.8 Q5.6 31.4 11.1 27.2 Q16.6 23.0 23.4 19.6 Q30.1 16.3 39.9 13.5 Q49.8 10.7 62.0 8.5 Q74.2 6.3 85.2 6.8 Q96.2 7.3 110.0 7.9 Q123.8 8.4 134.8 10.0 Q145.8 11.5 156.7 13.0 Q167.5 14.6 175.1 18.9 Q182.7 23.3 187.7 26.9 Q192.6 30.5 194.0 34.6 Q195.3 38.7 193.9 42.7 Q192.5 46.7 188.5 51.2 Q184.5 55.7 177.5 58.9 L170.4 62.1"/></svg></span></div>
-   <div class="a pencil">ここを、一緒に。</div>
+  <div class="slip anim"><div class="k"><span>あなたの会社・お店</span><span>これから</span></div>
+   <div class="b">わが社の強みは、<span class="loopw">うまく言えません。<svg class="pen" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M183.7 55.8 Q170.5 63.3 160.7 65.7 Q151.0 68.0 138.8 70.6 Q126.5 73.1 115.0 73.5 Q103.4 73.8 90.0 72.9 Q76.5 71.9 65.3 70.4 Q54.1 68.9 44.4 67.3 Q34.7 65.6 25.9 61.3 Q17.1 57.0 12.9 53.5 Q8.8 50.0 6.9 45.2 Q4.9 40.3 5.3 35.8 Q5.6 31.4 11.1 27.2 Q16.6 23.0 23.4 19.6 Q30.1 16.3 39.9 13.5 Q49.8 10.7 62.0 8.5 Q74.2 6.3 85.2 6.8 Q96.2 7.3 110.0 7.9 Q123.8 8.4 134.8 10.0 Q145.8 11.5 156.7 13.0 Q167.5 14.6 175.1 18.9 Q182.7 23.3 187.7 26.9 Q192.6 30.5 194.0 34.6 Q195.3 38.7 193.9 42.7 Q192.5 46.7 188.5 51.2 Q184.5 55.7 177.5 58.9 L170.4 62.1"/></svg></span></div>
+   <div class="a pencil write">ここを、一緒に。</div>
    <div class="n">箇条書きのメモや、雑談のような話からでも大丈夫です。それを聞き出すのが、最初の仕事です。</div></div>
  </div>
 </div></section>
@@ -303,4 +310,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div></section>
 
 <footer><div class="wrap"><span>© 2026 森川 悠介　Web制作</span><span>見本はすべて架空の会社・お店です</span></div></footer>
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+function split(el){var i=0;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType===3){var f=document.createDocumentFragment();n.textContent.split('').forEach(function(c){var s=document.createElement('span');s.className='ch';s.style.setProperty('--i',i++);s.textContent=c;f.appendChild(s)});el.replaceChild(f,n)}})}
+document.querySelectorAll('.write').forEach(split);
+var els=document.querySelectorAll('.anim');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.45});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body></html>
