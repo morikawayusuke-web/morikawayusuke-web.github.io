@@ -126,7 +126,8 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .pt thead th.d{color:var(--ink);font-weight:900}
 .pt td.m b{display:block;font-size:17px}
 .pt td.m small{color:var(--sub);font-size:13px}
-.pt td.y{font-family:Inter;font-weight:800;font-size:30px;white-space:nowrap;width:22%}
+.pt td.y{font-family:Inter;font-weight:800;font-size:30px;white-space:nowrap;width:24%;text-align:right}
+.pt td.e{text-align:right}
 .pt td.y i{font-style:normal;font-family:"Noto Sans JP";font-size:14px;font-weight:700;margin-left:2px}
 .pt td.y.p{font-size:19px;font-weight:600;color:#555}
 .pt td.e{font-size:15px;font-weight:700}
@@ -142,16 +143,14 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .fg span{font-size:14px;color:#444;line-height:1.85;display:block}
 /* contact */
 .contact{border-bottom:0}
-.routes{display:grid;grid-template-columns:1.2fr 1fr 1fr;border:1.5px solid var(--ink)}
+.routes{display:grid;grid-template-columns:1fr 1fr 1fr;border:1.5px solid var(--ink)}
 .routes a{display:flex;flex-direction:column;justify-content:space-between;min-height:230px;padding:28px 26px;text-decoration:none;border-right:1px solid var(--ink);transition:.2s}
 .routes a:last-child{border-right:0}
-.routes a:hover{background:var(--ink);color:#fff}
+.routes a:hover,.routes a:focus-visible{background:var(--ink);color:#fff;outline:none}
 .routes small{font-size:12px;letter-spacing:.14em;font-family:Inter}
 .routes b{font-size:22px;font-weight:900;line-height:1.5;display:block;margin:14px 0 10px}
 .routes span{font-size:13.5px;line-height:1.8;color:inherit;opacity:.8}
 .routes .go{font-family:Inter;font-weight:600;font-size:14px;margin-top:18px}
-.routes a.main{background:var(--ink);color:#fff}
-.routes a.main:hover{background:#fff;color:var(--ink)}
 .mail{margin-top:20px;font-size:14px;color:var(--sub)}
 footer{border-top:1.5px solid var(--ink);padding:26px 0;font-size:12px;color:var(--sub)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -190,7 +189,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <header><div class="wrap">
  <a class="brand" href="#top"><b>森川 悠介</b><span>WEB DESIGN</span></a>
- <nav><a href="#words">言葉から</a><a href="#works">見本</a><a href="#about">私について</a><a href="#price">料金</a><a class="cta" href="#contact">ご相談</a></nav>
+ <nav><a href="#words">伝わる言葉にする</a><a href="#works">見本</a><a href="#price">料金</a><a href="#flow">流れ</a><a class="cta" href="#contact">ご相談</a></nav>
 </div></header>
 
 <section class="hero" id="top"><div class="wrap">
@@ -203,7 +202,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <p class="bp">中小企業の<wbr>コーポレートサイトから、<wbr>個人で<wbr>営む<wbr>お店の<wbr>ホームページまで。<wbr>見た目を<wbr>整える<wbr>前に、<wbr>あなたの<wbr>会社や<wbr>お店の<wbr>「一番の<wbr>強み」を<wbr>聞き出して、<wbr>伝わる<wbr>言葉に<wbr>する<wbr>ところから<wbr>始めます。</p>
   <div class="btns"><a class="btn fill" href="#works">見本を見る　→</a><a class="btn" href="#contact">相談する</a></div>
  </div>
- <div class="idx"><a href="#words"><i>01</i>言葉から</a><a href="#works"><i>02</i>見本</a><a href="#about"><i>03</i>私について</a><a href="#price"><i>04</i>料金</a><a href="#contact"><i>05</i>ご相談</a></div>
+ <div class="idx"><a href="#words"><i>01</i>伝わる言葉にする</a><a href="#works"><i>02</i>見本</a><a href="#price"><i>04</i>料金</a><a href="#flow"><i>05</i>ご依頼の流れ</a><a href="#contact"><i>07</i>ご相談</a></div>
 </div></section>
 
 <section class="s" id="words"><div class="wrap">
@@ -243,12 +242,50 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  <p class="fic">※見本の会社・お店・文章・数字はすべて架空のものです。写真は商用利用可能なフリー素材を使用しています。</p>
 </div></section>
 
+
+
+
+
+<section class="s" id="talk"><div class="wrap">
+ <div class="sh"><div class="k"><b>03</b>HOW WE TALK</div><div><h2>やりとりは、<br>すべて文章で。</h2><p>お電話やオンライン会議はしていません。そのかわり、文章でのやりとりを丁寧に、早く行います。</p></div></div>
+ <div class="talk">
+  <div><b>言った・言わないが<br>起きません。</b><span>決めたことがすべて文字で残るので、あとから確認できます。</span></div>
+  <div><b>都合のいい時間に<br>返信できます。</b><span>お仕事の合間や閉店後など、ご自分のペースでお返事ください。</span></div>
+  <div><b>お返事は<br>24時間以内に。</b><span>基本的に、いただいたメッセージには1日以内にお返事します。</span></div>
+  <div><b>メモ書きからで<br>大丈夫です。</b><span>箇条書きや思いつきの一言でも、こちらで整理して形にします。</span></div>
+ </div>
+</div></section>
+
+<section class="s" id="price"><div class="wrap">
+ <div class="sh"><div class="k"><b>04</b>PRICE</div><div><h2>料金の目安</h2></div></div>
+ <table class="pt">
+  <tbody>
+   <tr><td class="m"><b>紹介文・キャッチコピー</b><small>お店やサービスの紹介文、メニュー説明など</small></td><td class="y">5,000<i>円〜</i></td></tr>
+   <tr><td class="m"><b>個人店の1ページホームページ</b><small>デザイン・スマホ対応・公開サポートまで</small></td><td class="y">30,000<i>円〜</i></td></tr>
+   <tr><td class="m"><b>コーポレートサイトのトップページデザイン</b><small>伝える言葉の整理から</small></td><td class="y">50,000<i>円〜</i></td></tr>
+   <tr><td class="m"><b>5ページ程度のコーポレートサイト</b><small>デザイン＋公開まで</small></td><td class="y">150,000<i>円〜</i></td></tr>
+   <tr><td class="m"><b>WordPressへの組み込み</b><small>既存サイトへの実装・リニューアル</small></td><td class="e">別途お見積り</td></tr>
+  </tbody>
+ </table>
+ <p class="pfoot">※価格はすべて税込です。内容やページ数により変わります。サーバー・ドメインはお客様名義でご用意いただきます。</p>
+</div></section>
+
+<section class="s" id="flow"><div class="wrap">
+ <div class="sh"><div class="k"><b>05</b>FLOW</div><div><h2>ご依頼の流れ</h2></div></div>
+ <div class="fg">
+  <div><span class="num">STEP 01</span><b>お話を聞く</b><span>会社やお店のこと、困っていることを、メッセージでお聞きします。</span></div>
+  <div><span class="num">STEP 02</span><b>伝える言葉を決める</b><span>一番の強みを一言にまとめ、ページに載せる内容を決めます。</span></div>
+  <div><span class="num">STEP 03</span><b>デザイン</b><span>デザイン案をお送りします。修正は2回まで含みます。</span></div>
+  <div><span class="num">STEP 04</span><b>公開・納品</b><span>公開作業をサポートし、納品して完了です。</span></div>
+ </div>
+</div></section>
+
 <section class="s about" id="about"><div class="wrap">
- <div class="sh"><div class="k"><b>03</b>ABOUT</div><div><h2>森川 悠介</h2></div></div>
+ <div class="sh"><div class="k"><b>06</b>ABOUT</div><div><h2>つくっている人</h2></div></div>
  <div class="body">
   <div></div>
   <div>
-   <p>食品メーカーの製造現場で働いたのち、東京都内で小さな飲食店を営んでいました。</p>
+   <p>森川 悠介です。食品メーカーの製造現場で働いたのち、東京都内で小さな飲食店を営んでいました。</p>
    <p>工場では、つくったものが誰にどう届いているのかが見えないもどかしさを知りました。お店では、毎日のようにお客さんに向けた紹介文を書いていました。ものづくりの現場と、お店を切り盛りする側。その両方を知っていることが、私の強みです。</p>
    <p>だからホームページは、「きれいにつくる」より先に、「なにを、誰に伝えるか」から考えます。</p>
   </div>
@@ -260,51 +297,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  </div>
 </div></section>
 
-<section class="s" id="talk"><div class="wrap">
- <div class="sh"><div class="k"><b>04</b>HOW WE TALK</div><div><h2>やりとりは、<br>すべて文章で。</h2><p>お電話やオンライン会議はしていません。そのかわり、文章でのやりとりを丁寧に、早く行います。</p></div></div>
- <div class="talk">
-  <div><b>言った・言わないが<br>起きません。</b><span>決めたことがすべて文字で残るので、あとから確認できます。</span></div>
-  <div><b>都合のいい時間に<br>返信できます。</b><span>お仕事の合間や閉店後など、ご自分のペースでお返事ください。</span></div>
-  <div><b>お返事は<br>24時間以内に。</b><span>基本的に、いただいたメッセージには1日以内にお返事します。</span></div>
-  <div><b>メモ書きからで<br>大丈夫です。</b><span>箇条書きや思いつきの一言でも、こちらで整理して形にします。</span></div>
- </div>
-</div></section>
-
-<section class="s" id="price"><div class="wrap">
- <div class="sh"><div class="k"><b>05</b>PRICE</div><div><h2>料金の目安</h2><p>直接ご依頼いただく場合と、ココナラ・ランサーズを経由する場合で、料金が少し変わります。</p></div></div>
- <table class="pt">
-  <thead><tr><th class="m">メニュー</th><th class="d">直接ご依頼</th><th>ココナラ・ランサーズ経由</th></tr></thead>
-  <tbody>
-   <tr><td class="m"><b>紹介文・キャッチコピー</b><small>お店やサービスの紹介文、メニュー説明など</small></td><td class="y">4,000<i>円〜</i></td><td class="y p">5,000円〜</td></tr>
-   <tr><td class="m"><b>個人店の1ページホームページ</b><small>デザイン・スマホ対応・公開サポートまで</small></td><td class="y">25,000<i>円〜</i></td><td class="y p">30,000円〜</td></tr>
-   <tr><td class="m"><b>コーポレートサイトのトップページデザイン</b><small>伝える言葉の整理から</small></td><td class="y">42,000<i>円〜</i></td><td class="y p">50,000円〜</td></tr>
-   <tr><td class="m"><b>5ページ程度のコーポレートサイト</b><small>デザイン＋公開まで</small></td><td class="y">125,000<i>円〜</i></td><td class="y p">150,000円〜</td></tr>
-   <tr><td class="m"><b>WordPressへの組み込み</b><small>既存サイトへの実装・リニューアル</small></td><td class="e">別途お見積り</td><td class="e" style="color:#555">別途お見積り</td></tr>
-  </tbody>
- </table>
- <div class="pnote">
-  <div><b>直接ご依頼：仲介手数料がない分、お得です。</b>メールでやりとりし、お見積りの際にお支払い方法をご案内します。</div>
-  <div><b>ココナラ・ランサーズ経由：はじめての方も安心です。</b>代金をサービス側が一時的に預かる「仮払い」の仕組みがあり、納品を確認してからお支払いが確定します。</div>
- </div>
- <p class="pfoot">※価格はすべて税込です。内容やページ数により変わります。サーバー・ドメインはお客様名義でご用意いただきます。</p>
-</div></section>
-
-<section class="s" id="flow"><div class="wrap">
- <div class="sh"><div class="k"><b>06</b>FLOW</div><div><h2>ご依頼の流れ</h2></div></div>
- <div class="fg">
-  <div><span class="num">STEP 01</span><b>お話を聞く</b><span>会社やお店のこと、困っていることを、メッセージでお聞きします。</span></div>
-  <div><span class="num">STEP 02</span><b>言葉に赤を入れる</b><span>強みを一言にまとめ、ページに載せる内容を決めます。</span></div>
-  <div><span class="num">STEP 03</span><b>デザイン</b><span>デザイン案をお送りします。修正は2回まで含みます。</span></div>
-  <div><span class="num">STEP 04</span><b>公開・納品</b><span>公開作業をサポートし、納品して完了です。</span></div>
- </div>
-</div></section>
-
 <section class="s contact" id="contact"><div class="wrap">
  <div class="sh"><div class="k"><b>07</b>CONTACT</div><div><h2>まずは、お話を<br>聞かせてください。</h2><p>「何を載せればいいか分からない」という段階からで大丈夫です。ご都合のいい窓口からどうぞ。</p></div></div>
  <div class="routes">
-  <a class="main" href="mailto:morikawa.yusuke.web@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87"><div><small>DIRECT</small><b>メールで<br>直接相談する</b><span>いちばんお得な料金でお受けします。</span></div><span class="go">MAIL →</span></a>
-  <a href="https://coconala.com/users/6446925" target="_blank" rel="noopener"><div><small>COCONALA</small><b>ココナラから<br>依頼する</b><span>仮払いで安心。個人店向けのメニューがあります。</span></div><span class="go">COCONALA →</span></a>
-  <a href="https://www.lancers.jp/profile/sugurukoma" target="_blank" rel="noopener"><div><small>LANCERS</small><b>ランサーズから<br>依頼する</b><span>仮払いで安心。企業のご依頼はこちらも便利です。</span></div><span class="go">LANCERS →</span></a>
+  <a href="https://coconala.com/users/6446925" target="_blank" rel="noopener"><div><small>COCONALA</small><b>ココナラから<br>依頼する</b><span>仮払いの仕組みで安心。個人店向けのメニューがあります。</span></div><span class="go">COCONALA →</span></a>
+  <a href="https://www.lancers.jp/profile/sugurukoma" target="_blank" rel="noopener"><div><small>LANCERS</small><b>ランサーズから<br>依頼する</b><span>仮払いの仕組みで安心。企業のご依頼にも。</span></div><span class="go">LANCERS →</span></a>
+  <a href="mailto:morikawa.yusuke.web@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87"><div><small>MAIL</small><b>メールで<br>相談する</b><span>メールで直接ご相談いただけます。</span></div><span class="go">MAIL →</span></a>
  </div>
  <p class="mail">morikawa.yusuke.web@gmail.com</p>
 </div></section>
