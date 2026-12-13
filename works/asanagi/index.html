@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=2000">
+<title>朝凪製作所（デザイン見本）</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1e2226;--gray:#2b3035;--mid:#5b6268;--line:#d9dcde;--bg:#f3f4f5;--red:#e60000}
+body{width:2000px;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif;-webkit-font-smoothing:antialiased}
+.en{font-family:"Poppins",sans-serif}
+img{display:block}
+.c{width:1470px;margin:0 auto;position:relative}
+.lab{display:flex;align-items:center;gap:18px;color:var(--red);font-size:18px;font-weight:700;letter-spacing:.1em}
+.lab::after{content:"";width:120px;height:2px;background:var(--red)}
+.lab .en{font-size:15px;color:var(--mid);font-weight:500;letter-spacing:.2em}
+.h2{font-size:52px;font-weight:700;line-height:1.45;letter-spacing:.02em;margin:22px 0 26px}
+.h2 em{font-style:normal;color:var(--red)}
+.lead{font-size:18px;line-height:2.05;color:#3c4248;letter-spacing:.03em}
+.btn{display:inline-flex;align-items:center;gap:18px;background:var(--red);color:#fff;font-weight:700;font-size:18px;padding:22px 40px;letter-spacing:.06em}
+.btn::after{content:"→";font-family:Poppins}
+.lk{display:inline-flex;align-items:center;gap:14px;color:var(--red);font-weight:700;font-size:17px;border-bottom:2px solid var(--red);padding-bottom:6px}
+.lk::after{content:"→";font-family:Poppins}
+/* drafting grid */
+.grid{background-image:linear-gradient(rgba(30,34,38,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,34,38,.05) 1px,transparent 1px);background-size:40px 40px}
+/* header */
+header{height:110px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;border-bottom:1px solid var(--line);background:#fff}
+.logo{display:flex;align-items:center;gap:16px;font-weight:700;font-size:24px;letter-spacing:.1em}
+.logo i{width:52px;height:52px;background:var(--ink);color:#fff;font-style:normal;font-size:15px;display:flex;align-items:center;justify-content:center}
+nav{display:flex;align-items:center;gap:34px;font-size:16px;font-weight:500}
+nav .jp{color:var(--red);font-family:Poppins;font-weight:600}
+nav .cta{background:var(--red);color:#fff;padding:16px 26px}
+/* hero */
+.hero{position:relative;height:1100px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.94) 0,rgba(255,255,255,.86) 30%,rgba(255,255,255,0) 52%)}
+.hero .txt{position:absolute;left:265px;top:170px;width:1000px}
+.hero .tag{font-family:Poppins;font-weight:600;font-size:16px;letter-spacing:.3em;color:var(--red);margin-bottom:30px;display:flex;align-items:center;gap:16px}
+.hero .tag::before{content:"";width:46px;height:2px;background:var(--red)}
+.hero h1{white-space:nowrap;font-size:70px;font-weight:900;line-height:1.38;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{font-size:18px;line-height:2.05;color:#2e3439;margin:40px 0 48px;width:700px}
+.hero .note{position:absolute;right:64px;top:40px;color:#fff;font-family:Poppins;font-size:13px;letter-spacing:.24em;text-align:right;line-height:2;opacity:.9}
+.hero .dim{position:absolute;left:265px;top:120px;width:720px;height:20px;border-left:1px solid #8a9096;border-right:1px solid #8a9096}
+.hero .dim::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:#8a9096}
+.hero .dim span{position:absolute;left:50%;top:0;transform:translateX(-50%);background:#fff;padding:0 12px;font-family:Poppins;font-size:12px;letter-spacing:.2em;color:#6b7278}
+/* process */
+.proc{position:relative;margin-top:-120px;z-index:3}
+.proc .c{background:var(--gray);color:#fff;padding:40px 56px 44px}
+.proc .ttl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:30px}
+.proc .ttl b{font-size:22px;letter-spacing:.06em}
+.proc .ttl span{font-family:Poppins;font-size:13px;letter-spacing:.24em;color:#9aa1a7}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);position:relative}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:15px;height:2px;background:var(--red)}
+.st{text-align:center;position:relative}
+.st i{display:block;width:32px;height:32px;border-radius:50%;background:var(--gray);border:2px solid var(--red);margin:0 auto 18px;position:relative}
+.st i::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--red)}
+.st b{display:block;font-size:24px;letter-spacing:.08em}
+.st span{display:block;font-family:Poppins;font-size:12px;letter-spacing:.2em;color:#9aa1a7;margin-top:6px}
+.st em{display:block;font-style:normal;font-size:13px;color:#c9ced2;margin-top:10px}
+</style></head><body>
+
+<header>
+ <div class="logo"><i>朝凪</i>朝凪製作所</div>
+ <nav><span>TOPICS</span><span>当社の強み</span><span>サービス案内 ▾</span><span>課題解決事例</span><span>保有設備・技術スペック</span><span>会社案内</span><span>パートナー企業募集</span><span class="jp">JP / EN</span><span class="cta">お問い合わせ</span></nav>
+</header>
+
+<section class="hero">
+ <img src="hero.jpg" alt="">
+ <div class="veil"></div>
+ <div class="dim"><span>FROM DRAWING TO STEEL</span></div>
+ <div class="txt">
+  <div class="tag en">ENGINEERING × MANUFACTURING</div>
+  <h1>構想をカタチにする<em>設計力。</em><br>確かな技術で、<br>製造から組立まで。</h1>
+  <p>朝凪製作所は、構想設計から大型製缶・精密機械加工、装置の組立・試運転まで一貫して対応するエンジニアリング製造メーカーです。製造現場を熟知した設計者と、創業から受け継ぐ加工技術を持つ職人が連携。設計段階から製造方法や組立工程を見据え、品質・コスト・製作工程を考慮したものづくりを行っています。</p>
+  <span class="btn">構想・設計 / 加工・OEM製造について相談する</span>
+ </div>
+ <div class="note">図面から、鉄へ。<br>DRAWING → STEEL → MACHINE</div>
+</section>
+
+<section class="proc"><div class="c">
+ <div class="ttl"><b>図面のない構想から、動く装置まで。すべての工程を、ひとつの窓口で。</b><span>ONE-STOP PROCESS</span></div>
+ <div class="steps">
+  <div class="st"><i></i><b>構想</b><span>CONCEPT</span><em>現地調査・仕様の具体化</em></div>
+  <div class="st"><i></i><b>設計</b><span>DESIGN</span><em>3D CAD・ODM</em></div>
+  <div class="st"><i></i><b>加工</b><span>MACHINING</span><em>大型マシニング</em></div>
+  <div class="st"><i></i><b>製缶</b><span>FABRICATION</span><em>大型製缶・溶接</em></div>
+  <div class="st"><i></i><b>組立</b><span>ASSEMBLY</span><em>機械組立・電装配線</em></div>
+  <div class="st"><i></i><b>試運転</b><span>TEST RUN</span><em>検査・アフターフォロー</em></div>
+ </div>
+</div></section>
+
+<style>
+.prob{padding:170px 0 160px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:64px}
+.pc{border:1px solid var(--line);background:#fff;position:relative}
+.pc .im{height:290px;overflow:hidden;position:relative}
+.pc .im img{width:100%;height:100%;object-fit:cover}
+.pc .q{position:absolute;left:0;top:0;background:var(--red);color:#fff;font-family:Poppins;font-weight:600;font-size:15px;letter-spacing:.14em;padding:10px 18px}
+.pc .bd{padding:34px 34px 36px}
+.pc h3{font-size:23px;line-height:1.6;font-weight:700;min-height:80px}
+.pc .arrow{display:flex;align-items:center;gap:12px;color:var(--mid);font-size:14px;margin:22px 0 20px}
+.pc .arrow::before{content:"";flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--mid);background:no-repeat center/12px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M6 1v10M2 7l4 4 4-4' stroke='%235b6268' fill='none' stroke-width='1.4'/%3E%3C/svg%3E")}
+.pc .btn{width:100%;justify-content:space-between;font-size:17px;padding:20px 26px}
+</style>
+<section class="prob grid"><div class="c">
+ <div class="lab">お困りごとから探す</div>
+ <h2 class="h2">ものづくりの課題に、<em>設計と製造の両面</em>からお応えします。</h2>
+ <p class="lead">新しい装置の構想を具体化したい。製造を任せられる工場を探している。大型部品の加工先が見つからない。<br>朝凪製作所は、お客様が抱えるさまざまな課題に対し、設計から製造・組立までの技術と設備を活かしてお応えします。</p>
+ <div class="pgrid">
+  <div class="pc"><div class="im"><img src="mk_5.jpg"><span class="q en">CASE 01</span></div><div class="bd"><h3>アイデアはあるけれど、<br>図面や仕様が決まっていない。</h3><div class="arrow">構想設計・ODMで解決</div><span class="btn">エンジニアリングサービスを見る</span></div></div>
+  <div class="pc"><div class="im"><img src="mk_3.jpg"><span class="q en">CASE 02</span></div><div class="bd"><h3>大型架台の溶接精度や、<br>大物部品の加工精度に課題がある。</h3><div class="arrow">大型製缶・精密機械加工で解決</div><span class="btn">製造・ものづくりサービスを見る</span></div></div>
+  <div class="pc"><div class="im"><img src="mk_4.jpg"><span class="q en">CASE 03</span></div><div class="bd"><h3>自社に工場がなく、大型装置の<br>製造・組立を一括で任せたい。</h3><div class="arrow">OEM・受託製造で解決</div><span class="btn">OEM・受託製造サービスを見る</span></div></div>
+ </div>
+</div></section>
+
+<style>
+.why{background:var(--gray);color:#fff;padding:160px 0 170px;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px}
+.why .lab .en,.why .lead{color:#b9bfc4}
+.why .top{display:grid;grid-template-columns:1fr 560px;gap:80px;align-items:end}
+.why .ph{height:380px;overflow:hidden;position:relative}
+.why .ph img{width:100%;height:100%;object-fit:cover}
+.why .ph::after{content:"";position:absolute;left:-1px;top:24px;width:6px;height:120px;background:var(--red)}
+.rs{display:grid;grid-template-columns:repeat(5,1fr);margin-top:90px;border-top:1px solid rgba(255,255,255,.22)}
+.r{padding:40px 30px 10px 0;position:relative}
+.r+.r{padding-left:30px;border-left:1px solid rgba(255,255,255,.14)}
+.r .n{font-family:Poppins;font-weight:600;font-size:64px;line-height:1;color:var(--red)}
+.r .n small{font-size:13px;letter-spacing:.24em;color:#9aa1a7;margin-left:10px;vertical-align:middle}
+.r h3{font-size:21px;line-height:1.65;margin:26px 0 16px;font-weight:700}
+.r p{font-size:15px;line-height:1.95;color:#c3c8cc}
+.why .more{margin-top:60px;text-align:right}
+.why .lk{color:#fff;border-color:#fff}
+</style>
+<section class="why"><div class="c">
+ <div class="top"><div>
+  <div class="lab">朝凪製作所が選ばれる理由 <span class="en">REASON</span></div>
+  <h2 class="h2">設計と製造が直結する、<br>一貫対応のものづくり。</h2>
+  <p class="lead">優れた装置をつくるためには、設計の段階から加工や組立のことまで考える必要があります。朝凪製作所では、設計者と製造現場の技術者が社内で連携し、構想から完成までを見据えたものづくりを行っています。お客様のご要望に応じて必要な工程から対応できる柔軟性と、設計・加工・組立をつなぐ一貫体制が私たちの強みです。</p>
+ </div><div class="ph"><img src="mk_1.jpg"></div></div>
+ <div class="rs">
+  <div class="r"><div class="n">01<small>REASON</small></div><h3>構想設計から受託製造まで、必要な工程をお任せいただけます。</h3><p>図面のない初期構想から、完成図面に基づく部品加工や装置の組立まで幅広く対応します。</p></div>
+  <div class="r"><div class="n">02<small>REASON</small></div><h3>組立まで見据えた設計で、手戻りと製作コストを抑えます。</h3><p>加工方法や溶接時の熱歪み、組立工程を考慮して設計を進め、品質を維持しながらコストと工期を最適化します。</p></div>
+  <div class="r"><div class="n">03<small>REASON</small></div><h3>創業から受け継ぐ技術で、装置の土台から精度を支えます。</h3><p>熱歪みを見込んだ大型製缶と、大型マシニングセンターによる精密加工を組み合わせます。</p></div>
+  <div class="r"><div class="n">04<small>REASON</small></div><h3>自社技術とパートナー連携で、途中の変更にも柔軟に対応します。</h3><p>当社が窓口となり工程を取りまとめ、追加加工や修正を迅速に検討できます。</p></div>
+  <div class="r"><div class="n">05<small>REASON</small></div><h3>食品・半導体・自動車など、用途に応じた装置づくりに対応します。</h3><p>衛生面を考慮した構造、振動対策、高剛性フレームなど、用途に応じてご提案します。</p></div>
+ </div>
+ <div class="more"><span class="lk">朝凪製作所が選ばれる理由を見る</span></div>
+</div></section>
+
+<style>
+.svc{padding:170px 0 150px}
+.sv{display:grid;grid-template-columns:760px 1fr;gap:80px;align-items:center;margin-top:90px;position:relative}
+.sv.rev{grid-template-columns:1fr 760px}.sv.rev .im{order:2}
+.sv .im{height:470px;overflow:hidden;position:relative}
+.sv .im img{width:100%;height:100%;object-fit:cover}
+.sv .im .k{position:absolute;left:0;bottom:0;background:#fff;padding:18px 26px 0 0;font-family:Poppins;font-weight:600;font-size:15px;letter-spacing:.24em;color:var(--red)}
+.sv.rev .im .k{left:auto;right:0;padding:18px 0 0 26px}
+.sv .no{font-family:Poppins;font-weight:600;font-size:110px;line-height:.9;color:transparent;-webkit-text-stroke:1.5px #c4c8cc}
+.sv .cat{display:inline-block;background:var(--gray);color:#fff;font-size:15px;padding:8px 16px;margin:24px 0 14px;letter-spacing:.06em}
+.sv h3{font-size:36px;line-height:1.55;font-weight:700;margin-bottom:22px}
+.sv .sub{font-size:16px;color:var(--mid);margin-bottom:20px;font-weight:700}
+.sv p{font-size:17px;line-height:2;color:#3c4248;margin-bottom:34px}
+</style>
+<section class="svc"><div class="c">
+ <div class="lab">サービス案内 <span class="en">SERVICE</span></div>
+ <h2 class="h2">構想設計・製造加工・装置組立。<br>ものづくりの各工程を、確かな技術で支えます。</h2>
+ <div class="sv"><div class="im"><img src="mk_10.jpg"><span class="k">ENGINEERING</span></div><div>
+  <div class="no">01</div><span class="cat">エンジニアリングサービス｜構想設計・ODM</span>
+  <h3>図面のないアイデアを、<br>製造できる装置設計へ。</h3>
+  <p>現場での課題や装置の構想をもとに、現地調査や3D CADを活用して仕様・構造を具体化します。製造現場の知見を設計に取り入れ、加工方法や組立工程まで考慮した実現性の高い設計をご提案します。</p>
+  <span class="lk">エンジニアリングサービスを見る</span></div></div>
+ <div class="sv rev"><div class="im"><img src="mk_6.jpg"><span class="k">MANUFACTURING</span></div><div>
+  <div class="no">02</div><span class="cat">製造・ものづくりサービス｜大型製缶・精密機械加工</span>
+  <h3>大型架台から精密部品まで、<br>求められる精度に応える加工技術。</h3>
+  <p>創業から受け継ぐ製缶・機械加工技術を活かし、装置の基礎となる大型架台や精密プレートなどを製作します。溶接時の熱歪みを考慮した製缶技術と大型切削加工設備を組み合わせ、単品から高精度な部品製作に対応します。</p>
+  <span class="lk">製造・ものづくりサービスを見る</span></div></div>
+ <div class="sv"><div class="im"><img src="mk_4.jpg"><span class="k">OEM / ASSEMBLY</span></div><div>
+  <div class="no">03</div><span class="cat">OEM・受託製造サービス｜装置一貫組立・試運転・アフターフォロー</span>
+  <h3>部品調達から装置の完成まで、<br>製造工程をまとめて<br>お任せいただけます。</h3>
+  <p>ファブレス企業様や装置メーカー様の製造パートナーとして、部品調達・加工から機械組立、電装配線、社内試運転まで一括して対応します。完成後の試運転や納入後の不具合修正・アフターフォローまで、装置づくりを継続して支えます。</p>
+  <span class="lk">OEM・受託製造サービスを見る</span></div></div>
+</div></section>
+
+<style>
+.case{background:var(--bg);padding:160px 0 160px}
+.case .head{display:flex;justify-content:space-between;align-items:flex-end}
+.cbig{display:grid;grid-template-columns:820px 1fr;background:#fff;margin-top:64px;border:1px solid var(--line)}
+.cbig .im{height:560px;overflow:hidden}.cbig .im img{width:100%;height:100%;object-fit:cover}
+.cbig .bd{padding:56px 60px;position:relative}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.tags span{font-size:14px;border:1px solid var(--ink);padding:6px 14px}
+.cbig h3{font-size:27px;line-height:1.6;font-weight:700}
+.stat{display:flex;align-items:flex-end;gap:16px;margin:30px 0 22px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat b{font-family:Poppins;font-weight:700;font-size:120px;line-height:.85;color:var(--red)}
+.stat b small{font-size:56px}
+.stat span{font-size:20px;font-weight:700;line-height:1.5;padding-bottom:6px}
+.cbig p{font-size:16px;line-height:1.95;color:#3c4248;margin-bottom:26px}
+.csm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:36px}
+.cs{background:#fff;border:1px solid var(--line);display:grid;grid-template-columns:220px minmax(0,1fr)}.cs h4,.cs p{overflow-wrap:anywhere}
+.cs .ph{background:#cfd3d6;display:flex;align-items:center;justify-content:center;color:#7d858b;font-size:14px}
+.cs .bd{padding:32px 34px}
+.cs h4{font-size:20px;line-height:1.6;margin-bottom:12px}
+.cs p{font-size:14px;line-height:1.9;color:var(--mid);margin-bottom:16px}
+.case .more{text-align:right;margin-top:50px}
+</style>
+<section class="case grid"><div class="c">
+ <div class="head"><div><div class="lab">製作実績・課題解決事例 <span class="en">CASE STUDY</span></div>
+  <h2 class="h2">お客様の課題に、設計と製造の技術で応える。</h2></div></div>
+ <p class="lead">製造現場の省力化や装置の品質向上、製造工程の外部委託など、お客様が抱える課題はさまざまです。朝凪製作所では、設計と製造の両面から課題を捉え、目的に応じたものづくりを行っています。</p>
+ <div class="cbig"><div class="im"><img src="mk_9.jpg"></div><div class="bd">
+  <div class="tags"><span>業界：食品・医薬品</span><span>対応領域：構想設計・ODM／精密機械加工</span></div>
+  <h3>作業の省力化と衛生面への配慮を両立。</h3>
+  <div class="stat"><b>25<small>%</small></b><span>構造の見直しで<br>製作コストを削減</span></div>
+  <p>限られた設置スペースに対応する専用搬送レイアウトを設計。丸洗いが可能なサニタリー構造を採用しました。設計から製造までの一貫対応により、短工期での稼働開始にもつなげました。</p>
+  <span class="lk">この事例の詳細を見る</span></div></div>
+ <div class="csm">
+  <div class="cs"><div class="ph" style="padding:0;overflow:hidden"><img src="mk_6.jpg" style="width:100%;height:100%;object-fit:cover"></div><div class="bd"><div class="tags"><span>業界：精密機械</span><span>対応領域：製造・機械加工</span></div><h4>試作から量産まで、精密プレートの加工を一括で</h4><p>図面のみのご支給から、治具の設計・試作・量産加工までを一貫して担当しました。</p><span class="lk">この事例の詳細を見る</span></div></div>
+  <div class="cs"><div class="ph" style="padding:0;overflow:hidden"><img src="mk_3.jpg" style="width:100%;height:100%;object-fit:cover"></div><div class="bd"><div class="tags"><span>業界：建設機械</span><span>対応領域：製缶・溶接</span></div><h4>大型フレームの溶接歪みを抑え、組立工数を削減</h4><p>溶接順序と治具を見直し、後工程での修正作業を大幅に減らしました。</p><span class="lk">この事例の詳細を見る</span></div></div>
+ </div>
+ <div class="more"><span class="lk">課題解決事例をもっと見る</span></div>
+</div></section>
+
+<style>
+.eq{padding:160px 0 150px}
+.eq .tbl{margin-top:70px;border-top:2px solid var(--ink)}
+.eq .row{display:grid;grid-template-columns:120px 420px 1fr 360px;gap:40px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line)}
+.eq .n{font-family:Poppins;font-weight:600;font-size:44px;color:var(--red)}
+.eq h3{font-size:24px;font-weight:700;line-height:1.5}
+.eq p{font-size:16px;line-height:1.9;color:#3c4248}
+.eq .spec{font-size:15px;line-height:1.8;background:var(--bg);padding:16px 20px;border-left:3px solid var(--red)}
+.eq .spec b{display:block;font-size:12px;letter-spacing:.2em;color:var(--mid);font-family:Poppins;margin-bottom:4px}
+.eq .more{text-align:right;margin-top:46px}
+</style>
+<section class="eq"><div class="c">
+ <div class="lab">保有設備・生産体制 <span class="en">FACILITY</span></div>
+ <h2 class="h2">大型部品の加工から装置組立まで。<br>一貫したものづくりを支える設備と生産体制。</h2>
+ <p class="lead">大型製缶・精密機械加工に対応する製造設備と、大型装置の組立が可能なアセンブリ環境を備えています。</p>
+ <div class="tbl">
+  <div class="row"><div class="n">01</div><h3>大型機械加工設備</h3><p>門型マシニングセンターや立形マシニングセンターを備え、大型プレートをはじめとする装置部品の精密切削加工に対応します。</p><div class="spec"><b>MAIN EQUIPMENT</b>門型マシニングセンター／立形マシニングセンター</div></div>
+  <div class="row"><div class="n">02</div><h3>大型製缶・溶接設備</h3><p>大型精密定盤や各種溶接設備を活用し、大型架台やフレームの製作に対応。衛生面が求められる装置のサニタリー溶接にも対応可能です。</p><div class="spec"><b>MAIN EQUIPMENT</b>大型精密定盤／TIG溶接機／半自動溶接機</div></div>
+  <div class="row"><div class="n">03</div><h3>装置組立・アセンブリ環境</h3><p>大型自動化ラインの連結や複数装置の並行組立が可能なフラットスペースと天井クレーンを備え、部品の搬入から試運転まで対応します。</p><div class="spec"><b>MAIN EQUIPMENT</b>大型アセンブリスペース／天井クレーン</div></div>
+  <div class="row"><div class="n">04</div><h3>品質保証・検査体制</h3><p>三次元測定機や精密水準器で部品や装置の精度を確認。ご要望に応じて出荷前検査成績書の発行にも対応します。</p><div class="spec"><b>MAIN EQUIPMENT</b>三次元測定機／精密水準器</div></div>
+ </div>
+ <div class="more"><span class="lk">保有設備・技術スペックをもっと見る</span></div>
+</div></section>
+
+<style>
+.np{padding:0 0 160px}
+.np .c{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.news .it{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);font-size:16px}
+.news .it span{font-family:Poppins;color:var(--mid)}
+.news .lk{margin-top:30px}
+.pt{position:relative;height:100%;min-height:440px;overflow:hidden;color:#fff}
+.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pt::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,34,38,.92),rgba(30,34,38,.6));z-index:1}
+.pt .bd{position:relative;z-index:2;padding:56px}
+.pt .lab .en{color:#c3c8cc}
+.pt h3{font-size:30px;line-height:1.6;margin:22px 0 18px}
+.pt p{font-size:15px;line-height:1.9;color:#d3d7da;margin-bottom:30px}
+.pt .lk{color:#fff;border-color:#fff}
+</style>
+<section class="np"><div class="c">
+ <div class="news"><div class="lab">お知らせ <span class="en">NEWS</span></div><h2 class="h2">TOPICS</h2>
+  <div class="it"><span>2026.12.08</span>設計部門の新オフィスが稼働しました</div>
+  <div class="it"><span>2026.12.01</span>年末年始休業のお知らせ</div>
+  <div class="it"><span>2026.11.20</span>大型五面加工機を導入しました</div>
+  <span class="lk">お知らせ一覧</span></div>
+ <div class="pt"><img src="mk_8.jpg"><div class="bd"><div class="lab">パートナー企業募集 <span class="en">PARTNER</span></div>
+  <h3>ものづくりを共に支える、<br>パートナー企業様を募集しています。</h3>
+  <p>機械設計、金属加工・製缶、電装配線、据付工事などの分野で、当社と連携いただける企業様・個人事業主様を広く募集しています。</p>
+  <span class="lk">パートナー企業募集を見る</span></div></div>
+</div></section>
+
+<style>
+.ct{background:var(--gray);color:#fff;padding:140px 0 120px;position:relative}
+.ct .c{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ct .lab .en{color:#b9bfc4}
+.ct .h2{font-size:40px}
+.ct .lead{color:#c3c8cc}
+.ct .box{display:grid;gap:24px}
+.ct .b{background:#fff;color:var(--ink);padding:36px 40px;display:grid;grid-template-columns:70px 1fr;gap:24px;align-items:center}
+.ct .b img{width:54px;height:54px;object-fit:contain}
+.ct .b small{display:block;font-size:14px;color:var(--mid)}
+.ct .b b{font-family:Poppins;font-size:44px;font-weight:600;letter-spacing:.02em;line-height:1.2}
+.ct .b .t{font-size:14px;color:var(--mid)}
+.ct .b.r{background:var(--red);color:#fff}.ct .b.r small{color:#fde}
+.ct .b.r b{font-family:inherit;font-size:24px}
+.ct .b.r img{filter:invert(1)}
+footer{background:#16191c;color:#c3c8cc;padding:90px 0 40px}
+footer .c{display:grid;grid-template-columns:1fr 1fr 1fr;gap:60px}
+footer .logo{color:#fff}
+footer .logo i{background:#fff;color:var(--ink)}
+footer p{font-size:14px;line-height:2;margin-top:24px}
+footer ul{list-style:none;font-size:15px;line-height:2.4}
+footer .cp{text-align:center;font-size:13px;margin-top:70px;color:#7d858b;font-family:Poppins}
+.pt2{position:absolute;right:64px;top:-36px;width:72px;height:72px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px}
+</style>
+<section class="ct"><div class="pt2">↑</div><div class="c">
+ <div><div class="lab">お問い合わせ <span class="en">CONTACT</span></div>
+  <h2 class="h2">構想段階のご相談から、<br>加工・装置製造の<br>お見積もりまで。</h2>
+  <p class="lead">技術担当者がお客様の課題やご要望を伺い、設計・製造の両面から対応方法をご提案します。工場見学や製造設備に関するご相談も承っております。</p></div>
+ <div class="box">
+  <div class="b"><svg width="56" height="56" viewBox="0 0 24 24" fill="#e60000"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><div><small>お電話でのお問い合わせ</small><b>0000-00-0000</b><div class="t">受付時間　平日 8:30〜17:30</div></div></div>
+  <div class="b r"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#e60000" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><small>CADデータ・PDFの添付も可能です</small><b>メールフォームからのお問い合わせ →</b></div></div>
+ </div>
+</div></section>
+<footer><div class="c">
+ <div><div class="logo"><i>朝凪</i>朝凪製作所</div><p>〒000-0000　〇〇県〇〇市〇〇町0000<br>TEL. 0000-00-0000　FAX. 0000-00-0000</p></div>
+ <ul><li>TOPICS</li><li>当社の強み</li><li>課題解決事例</li><li>保有設備・技術スペック</li></ul>
+ <ul><li>サービス案内</li><li>　- エンジニアリングサービス</li><li>　- 製造・ものづくりサービス</li><li>　- OEM・受託製造サービス</li><li>会社案内／パートナー企業募集／お問い合わせ</li></ul>
+</div><div class="cp">©2026　朝凪製作所（架空の企業です）. This is a design sample.</div></footer>
+</body></html>
