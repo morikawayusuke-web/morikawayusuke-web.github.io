@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>森川悠介｜伝える言葉からつくるホームページ制作</title>
+<meta name="description" content="中小企業のコーポレートサイトから、個人で営むお店のホームページまで。デザインの前に、伝える言葉を一緒に整えます。Web制作・森川悠介。">
+<link rel="canonical" href="https://morikawayusuke-web.github.io/">
+<meta property="og:title" content="森川悠介｜伝える言葉からつくるホームページ制作">
+<meta property="og:description" content="デザインの前に、伝える言葉を一緒に整えます。中小企業のコーポレートサイトから、個人店のホームページまで。">
+<meta property="og:image" content="https://morikawayusuke-web.github.io/img/ogp.jpg">
+<meta property="og:url" content="https://morikawayusuke-web.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f5f0;--ink:#1b1b1b;--sub:#6d6a64;--line:#dcd8cf;--red:#c8372d;--w:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans JP","Noto Sans CJK JP",sans-serif;font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.serif{font-family:"Noto Serif JP","Noto Serif CJK JP",serif}
+.red{font-family:"Klee One","Noto Serif CJK JP",cursive;color:var(--red)}
+.wrap{width:min(var(--w),calc(100% - 48px));margin:0 auto}
+header{position:sticky;top:0;z-index:10;background:rgba(247,245,240,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{text-decoration:none;display:flex;align-items:baseline;gap:12px}
+.brand b{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:21px;letter-spacing:.12em}
+.brand span{font-size:12px;color:var(--sub);letter-spacing:.14em}
+nav{display:flex;gap:26px;font-size:14px}
+nav a{text-decoration:none}
+nav a.cta{background:var(--ink);color:var(--paper);padding:8px 18px}
+.lab{display:block;font-size:12px;letter-spacing:.3em;color:var(--red);margin-bottom:14px}
+h2.ttl{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-weight:700;font-size:clamp(26px,3.4vw,38px);line-height:1.55;letter-spacing:.03em}
+section{padding:110px 0}
+.lead{color:var(--sub);margin-top:18px;max-width:640px}
+
+/* hero */
+.hero{padding:90px 0 110px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-weight:700;font-size:clamp(26px,3.6vw,46px);line-height:1.5;letter-spacing:.02em}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(200,55,45,.18) 62%)}
+.hero p.sub{margin:28px 0 36px;color:#3d3b37;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border:1.5px solid var(--ink)}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.proof{background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.06);padding:34px 34px 30px;position:relative;transform:rotate(1.2deg)}
+.proof .meta{padding-right:70px;display:flex;justify-content:space-between;font-size:11px;color:var(--sub);letter-spacing:.12em;border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:22px}
+.proof .before{font-size:20px;line-height:1.7;color:#555;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2.5px}
+.proof .arrow{display:block;width:40px;height:44px;margin:8px 0 6px 30px}
+.proof .after{font-size:clamp(21px,2.3vw,30px);line-height:1.5;white-space:nowrap}
+.proof .note{margin-top:20px;font-size:13px;color:var(--sub);border-top:1px dashed var(--line);padding-top:14px}
+.proof .note b{color:var(--red);font-weight:500}
+.stamp{position:absolute;right:-14px;top:-18px;width:86px;height:86px;border:2px solid var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--red);font-size:12px;line-height:1.35;text-align:center;transform:rotate(-12deg);background:rgba(255,255,255,.8);font-weight:700;letter-spacing:.05em}
+
+/* words */
+.words{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.wc{border:1px solid var(--line);padding:28px 26px;background:var(--paper)}
+.wc .k{font-size:12px;color:var(--sub);letter-spacing:.14em}
+.wc .b{margin-top:16px;color:#777;font-size:15px;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.wc .a{margin-top:6px;font-size:22px;line-height:1.55}
+.wc p{margin-top:16px;font-size:14px;color:var(--sub);line-height:1.85}
+.wc.q .a{color:var(--ink);font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-weight:700;font-size:19px}
+
+/* works */
+.works .item{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;margin-top:64px}
+.works .item.rev{grid-template-columns:1fr 1.25fr}
+.works .item.rev .shot{order:2}
+.shot{background:#fff;border:1px solid var(--line);box-shadow:0 20px 44px rgba(0,0,0,.08)}
+.shot .bar{height:28px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:0 12px}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#e2ded5}
+.shot .bar span{margin-left:10px;font-size:11px;color:var(--sub);letter-spacing:.04em}
+.works .no{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:13px;color:var(--red);letter-spacing:.2em}
+.works h3{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:27px;line-height:1.5;margin:6px 0 4px}
+.works .tag{font-size:13px;color:var(--sub)}
+.works p{margin:18px 0 22px;font-size:15px}
+.works ul{list-style:none;font-size:14px;color:#3d3b37;margin-bottom:26px}
+.works li{padding:7px 0;border-bottom:1px dashed var(--line)}
+.works li b{display:inline-block;width:6.5em;color:var(--sub);font-weight:500}
+.fic{font-size:12px;color:var(--sub);margin-top:56px;text-align:right}
+
+/* about */
+.about{background:var(--ink);color:#eeebe4}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.about .lab{color:#e8796f}
+.about h2{color:#fff}
+.about p{font-size:16px;line-height:2.05;color:#d6d2c9}
+.about p+p{margin-top:18px}
+.tl{margin-top:34px;border-left:1px solid #4a4845;padding-left:26px}
+.tl div{position:relative;padding:0 0 22px}
+.tl div::before{content:"";position:absolute;left:-31px;top:10px;width:9px;height:9px;border-radius:50%;background:#e8796f}
+.tl b{display:block;color:#fff;font-weight:500;font-size:16px}
+.tl span{font-size:14px;color:#a9a59c}
+
+/* service & price */
+.sg{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:50px;border-top:1px solid var(--line)}
+.sg div{padding:26px 26px 26px 0;border-bottom:1px solid var(--line)}
+.sg div:nth-child(odd){border-right:1px solid var(--line)}
+.sg div:nth-child(even){padding-left:26px}
+.sg b{display:block;font-size:18px;margin-bottom:4px}
+.sg span{font-size:14px;color:var(--sub)}
+.price{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pt{margin-top:46px;border-top:2px solid var(--ink)}
+.pr{display:grid;grid-template-columns:1fr auto;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);align-items:center}
+.pr b{font-size:18px;display:block}
+.pr small{color:var(--sub);font-size:14px}
+.pr .y{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:28px;font-weight:700;white-space:nowrap}
+.pr .y i{font-style:normal;font-size:15px;margin-left:2px}
+.pnote{font-size:13px;color:var(--sub);margin-top:18px}
+
+/* flow */
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px;counter-reset:s}
+.fg div{border-top:2px solid var(--ink);padding-top:18px}
+.fg div::before{counter-increment:s;content:"0" counter(s);font-family:"Noto Serif JP","Noto Serif CJK JP",serif;font-size:30px;color:var(--red);display:block;line-height:1.2;margin-bottom:8px}
+.fg b{display:block;font-size:17px;margin-bottom:6px}
+.fg span{font-size:14px;color:var(--sub);line-height:1.85;display:block}
+
+/* contact */
+.contact{text-align:center;padding:120px 0 130px}
+.contact h2{margin:0 auto}
+.contact .lead{margin:18px auto 0}
+.contact .btns{justify-content:center;margin-top:40px}
+.contact .mail{font-size:14px;color:var(--sub);margin-top:22px}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:12px;color:var(--sub)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:820px){
+ nav a:not(.cta){display:none}
+ section{padding:80px 0}
+ .hero{padding:56px 0 80px}
+ .hero .wrap,.works .item,.works .item.rev,.about .wrap{grid-template-columns:1fr;gap:36px}
+ .works .item.rev .shot{order:0}
+ .wg,.fg{grid-template-columns:1fr}
+ .sg{grid-template-columns:1fr}
+ .sg div:nth-child(odd){border-right:0}
+ .sg div:nth-child(even){padding-left:0}
+ .proof{transform:none}
+ .stamp{right:6px;top:-30px;width:68px;height:68px;font-size:11px}
+ .proof .after{font-size:20px}
+ .proof .meta span:first-child{display:none}
+ .proof .before{font-size:17px}
+ .pr .y{font-size:22px}
+}
+</style></head><body>
+
+<header><div class="wrap">
+ <a class="brand" href="#top"><b>森川 悠介</b><span>WEB DESIGN</span></a>
+ <nav><a href="#words">言葉から</a><a href="#works">見本</a><a href="#about">私について</a><a href="#price">料金</a><a class="cta" href="#contact">ご相談</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="lab">WEB DESIGN &amp; WORDS</span>
+  <h1><span style="white-space:nowrap">「なにを伝えるか」から、</span><br><em>ホームページを</em><br><em>つくります。</em></h1>
+  <p class="sub">中小企業のコーポレートサイトから、個人で営むお店のホームページまで。デザインに入る前に、あなたの会社やお店の強みを聞き出し、伝わる言葉に整えるところからお手伝いします。</p>
+  <div class="btns"><a class="btn fill" href="#works">見本を見る　→</a><a class="btn" href="#contact">相談してみる</a></div>
+ </div>
+ <div class="proof">
+  <span class="stamp">言葉から<br>つくる</span>
+  <div class="meta"><span>キャッチコピー　校正</span><span>製造メーカー（見本）</span></div>
+  <span class="before">金属加工・製缶・組立なら当社へ。</span>
+  <svg class="arrow" viewBox="0 0 40 44"><path d="M8 2 C 4 18, 18 30, 30 36" fill="none" stroke="#c8372d" stroke-width="2.2" stroke-linecap="round"/><path d="M22 38 L31 37 L28 28" fill="none" stroke="#c8372d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="after red">構想をカタチにする設計力。</div>
+  <p class="note"><b>赤字の理由：</b>できる作業を並べるより、「図面がなくても相談できる」という一番の強みを先に言い切る。</p>
+ </div>
+</div></section>
+
+<section class="words" id="words"><div class="wrap">
+ <span class="lab">FROM WORDS</span>
+ <h2 class="ttl">デザインの前に、言葉を整える。</h2>
+ <p class="lead">見た目を整えるだけなら、いまは誰でもできます。でも「結局なにが強みなのか」が伝わらないページは、どれだけきれいでも素通りされてしまいます。私は、お話を聞いて強みを言葉にするところから一緒に考えます。</p>
+ <div class="wg">
+  <div class="wc"><span class="k">製造メーカー（見本）</span><div class="b">金属加工・製缶・組立なら当社へ。</div><div class="a red">構想をカタチにする設計力。</div><p>作業の一覧ではなく、「設計から組立まで一社で」という強みを一言に。</p></div>
+  <div class="wc"><span class="k">古書店（見本）</span><div class="b">古本の販売・買取をしています。</div><div class="a red">探していない本に、会いにきてください。</div><p>品ぞろえではなく、「思いがけない一冊に出会う店」という体験を言葉に。</p></div>
+  <div class="wc q"><span class="k">あなたの会社・お店</span><div class="b">わが社の強みは、うまく言えません。</div><div class="a">それを聞き出すのが、<br>最初の仕事です。</div><p>箇条書きのメモや、雑談のような話からでも大丈夫です。</p></div>
+ </div>
+</div></section>
+
+<section class="works" id="works"><div class="wrap">
+ <span class="lab">WORKS</span>
+ <h2 class="ttl">見本</h2>
+ <p class="lead">どちらも架空の会社・お店を想定してつくった、実際に動くページです。クリックして、中までご覧ください。</p>
+ <div class="item">
+  <a class="shot" href="works/asanagi/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>朝凪製作所（架空）</span></div><img src="img/w_asanagi.jpg" alt="架空の製造メーカー・朝凪製作所のトップページ" loading="lazy"></a>
+  <div><span class="no">01</span><h3>朝凪製作所</h3><span class="tag">製造メーカーのコーポレートサイト（トップページ）</span>
+   <p>はじめて外注先を探す担当者に向けて、「図面がなくても相談できる」「設計から組立まで一社で」が最初の画面で伝わるように組み立てました。構想から試運転までの工程を一本の帯で見せています。</p>
+   <ul><li><b>想定する相手</b>設備の外注先を探す企業の担当者</li><li><b>工夫</b>工程の帯・事例の数字・設備一覧で信頼を積み上げる</li></ul>
+   <a class="btn" href="works/asanagi/" target="_blank" rel="noopener">ページを見る（PC表示）→</a></div>
+ </div>
+ <div class="item rev">
+  <a class="shot" href="works/getsuyosha/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>古書 月曜舎（架空）</span></div><img src="img/w_getsuyosha.jpg" alt="架空の古書店・月曜舎のホームページ" loading="lazy"></a>
+  <div><span class="no">02</span><h3>古書 月曜舎</h3><span class="tag">個人で営む古書店の、1ページのホームページ</span>
+   <p>店主の文章をそのまま主役にした1ページです。縦組みと横組みを切り替えられ、文字の並びそのものが店の空気を伝えます。営業時間や買取の案内も、同じ調子で読めるように整えました。</p>
+   <ul><li><b>想定する相手</b>本好きの常連と、ふらりと来る人</li><li><b>工夫</b>写真ではなく「言葉」で店を見せる</li></ul>
+   <a class="btn" href="works/getsuyosha/" target="_blank" rel="noopener">ページを見る →</a></div>
+ </div>
+ <p class="fic">※見本の会社・お店・文章・数字はすべて架空のものです。写真は商用利用可能なフリー素材を使用しています。</p>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+ <div><span class="lab">ABOUT</span><h2 class="ttl">森川 悠介</h2></div>
+ <div>
+  <p>食品メーカーの製造現場で働いたのち、新宿でコーヒー店を営んでいました。</p>
+  <p>工場では、つくったものが誰にどう届いているのかが見えないもどかしさを知りました。お店では、ほぼ毎日、新しく入荷したコーヒーの紹介文を書き続けました。ものづくりの現場と、お店を切り盛りする側。その両方を知っていることが、私の強みです。</p>
+  <p>だからこそ、ホームページは「きれいにつくる」より先に、「なにを、誰に伝えるか」から考えたいと思っています。</p>
+  <div class="tl">
+   <div><b>食品メーカー　製造現場</b><span>4年半</span></div>
+   <div><b>コーヒー店の経営（新宿）</b><span>2年半</span></div>
+   <div><b>Web制作</b><span>コーポレートサイト・個人店のホームページ</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="service"><div class="wrap">
+ <span class="lab">SERVICE</span>
+ <h2 class="ttl">できること</h2>
+ <div class="sg">
+  <div><b>コーポレートサイトのデザイン</b><span>トップページ・下層ページ／スマホ対応</span></div>
+  <div><b>個人店の1ページホームページ</b><span>メニュー・料金・営業時間・地図・予約まで</span></div>
+  <div><b>伝える言葉づくり</b><span>キャッチコピー・事業紹介・メニュー説明など</span></div>
+  <div><b>リニューアル・WordPress</b><span>今あるサイトの作り直し、WordPressへの組み込み</span></div>
+ </div>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+ <span class="lab">PRICE</span>
+ <h2 class="ttl">料金の目安</h2>
+ <div class="pt">
+  <div class="pr"><div><b>紹介文・キャッチコピー</b><small>お店やサービスの紹介文、メニュー説明など</small></div><div class="y">5,000<i>円〜</i></div></div>
+  <div class="pr"><div><b>個人店の1ページホームページ</b><small>デザイン・公開サポートまで（スマホ対応）</small></div><div class="y">30,000<i>円〜</i></div></div>
+  <div class="pr"><div><b>コーポレートサイトのトップページデザイン</b><small>伝える言葉の整理から</small></div><div class="y">50,000<i>円〜</i></div></div>
+  <div class="pr"><div><b>5ページ程度のコーポレートサイト</b><small>デザイン＋公開まで</small></div><div class="y">150,000<i>円〜</i></div></div>
+  <div class="pr"><div><b>WordPressへの組み込み</b><small>既存サイトへの実装・リニューアル</small></div><div class="y" style="font-size:18px">別途お見積り</div></div>
+ </div>
+ <p class="pnote">※価格はすべて税込です。内容やページ数により変わりますので、まずはお気軽にご相談ください。サーバー・ドメインはお客様名義でご用意いただきます。</p>
+</div></section>
+
+<section id="flow"><div class="wrap">
+ <span class="lab">FLOW</span>
+ <h2 class="ttl">ご依頼の流れ</h2>
+ <div class="fg">
+  <div><b>お話を聞く</b><span>会社やお店のこと、困っていることを、メッセージでお聞きします。</span></div>
+  <div><b>言葉を整える</b><span>強みを一言にまとめ、ページに載せる内容を決めます。</span></div>
+  <div><b>デザイン</b><span>デザイン案をお送りし、修正は2回まで含みます。</span></div>
+  <div><b>公開・納品</b><span>公開作業をサポートし、納品して完了です。</span></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <span class="lab">CONTACT</span>
+ <h2 class="ttl">まずは、お話を聞かせてください。</h2>
+ <p class="lead">「何を載せればいいか分からない」という段階からで大丈夫です。基本的に24時間以内にお返事します。</p>
+ <div class="btns">
+  <a class="btn fill" href="mailto:morikawa.yusuke.web@gmail.com?subject=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談する</a>
+  <a class="btn" href="https://coconala.com/users/6446925" target="_blank" rel="noopener">ココナラから依頼する</a>
+  <a class="btn" href="https://www.lancers.jp/profile/sugurukoma" target="_blank" rel="noopener">ランサーズから依頼する</a>
+ </div>
+ <p class="mail">morikawa.yusuke.web@gmail.com</p>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 森川 悠介　Web制作</span><span>見本はすべて架空の会社・お店です</span></div></footer>
+</body></html>
