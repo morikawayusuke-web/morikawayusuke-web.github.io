@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>古書 月曜舎（見本）</title>
+<meta name="claude:search" content="架空の古書店のホームページ見本。店主の長い文章がびっしり並び、その中に大きな一文が置かれている。縦組みと横組みを切り替えられ、最後に営業時間と行き方、買い取りの相談への導線がある。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@400;500&family=Crimson+Pro:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#eeeeec);--sub:light-dark(#77777a,#8d8d90);--line:light-dark(#111111,#eeeeec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.9 "Zen Kaku Gothic New",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.big{font-family:"Shippori Mincho B1",serif;font-weight:800;line-height:1.18;letter-spacing:.02em;margin:0}
+.en{font-family:"Crimson Pro",serif;font-style:italic}
+.wall{font-size:12.5px;line-height:1.85;text-align:justify;color:var(--ink);margin:0}
+.wall span{display:inline}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:2px solid var(--line);gap:12px;flex-wrap:wrap}
+.top .logo{font-size:20px}
+.top .r{display:flex;gap:6px;align-items:center;font-size:13px}
+.top button{font:inherit;font-size:13px;min-height:40px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.top button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+</style>
+<header class="top"><div class="logo en">Getsuyosha Books</div>
+<div class="r"><span style="color:var(--sub);margin-right:6px">組み方</span><button id="bv" aria-pressed="true">縦組み</button><button id="bh" aria-pressed="false">横組み</button></div></header>
+
+<style>
+.sec{border-bottom:2px solid var(--line);padding:56px 24px 64px;max-width:1400px;margin:0 auto}
+.meta{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-bottom:22px;gap:12px}
+/* 横組み */
+.h .lay,.v .lay{display:block}
+.h .sec .big{font-size:clamp(40px,8vw,120px);margin-bottom:36px;max-width:14em}
+.h .sec.s2 .big,.h .sec.s3 .big{font-size:clamp(34px,5.6vw,84px)}
+.h .wall{column-width:17em;column-gap:28px;column-fill:auto;height:290px;column-rule:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.v .big{writing-mode:vertical-rl;font-size:clamp(44px,7.4vw,118px);margin:0 0 36px auto;max-height:80vh}
+.v .sec.s2 .big,.v .sec.s3 .big{font-size:clamp(38px,5.6vw,86px)}
+.v .wall{writing-mode:vertical-rl;height:min(60vh,520px);font-size:13px;line-height:1.95;text-align:start}
+.wallbox{overflow:hidden;display:flex}
+.v .wallbox{justify-content:flex-end}
+.h .wallbox.head.hb .wall,.v .wallbox.tail.hb .wall{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 30%);mask-image:linear-gradient(to left,transparent 0,#000 30%)}
+.h .wallbox.tail.hb .wall,.v .wallbox.head.hb .wall{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%)}
+@media(max-width:700px){.h .wall{column-width:auto;columns:1;height:420px}.v .wall{height:58vh}
+.h .wallbox.head.hb .wall{-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent);mask-image:linear-gradient(to bottom,#000 62%,transparent)}
+.h .wallbox.tail.hb .wall{-webkit-mask-image:linear-gradient(to top,#000 62%,transparent);mask-image:linear-gradient(to top,#000 62%,transparent)}
+.h .sec.s2 .big,.h .sec.s3 .big{font-size:30px}}
+</style>
+<style>
+.next{display:flex;justify-content:center;margin-top:30px}
+.next a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 4px;font-size:13px;text-decoration:none;color:var(--sub)}
+.next a::after{content:"↓";font-size:16px;color:var(--ink)}
+.go{position:fixed;right:16px;bottom:16px;z-index:5;background:var(--ink);color:var(--bg);text-decoration:none;font-size:13px;min-height:44px;display:flex;align-items:center;padding:0 18px;transition:opacity .4s}
+.go.hide{opacity:0;pointer-events:none}
+</style>
+<a class="go" id="go" href="#zine">お店への行き方 ↓</a>
+<main id="root" class="v">
+ <section class="sec s1"><div class="meta"><span>古書 月曜舎　坂の途中の二階</span><span>営業 12:00〜19:00ごろ　月曜定休</span></div>
+  <div class="lay"><p class="big fade">探していない本に、<br>会いにきてください。</p><div class="wallbox head"><p class="wall" data-k="cap"></p></div></div>
+  <p class="cap">店主の文章より</p>
+  <div class="next"><a href="#s2">次は、買い取りのこと</a></div>
+ </section>
+
+ <section class="sec s2" id="s2"><div class="meta"><span>買い取りのこと</span><span>出張買取あり</span></div>
+  <div class="lay"><p class="big fade">手放す日のことを、<br>本は覚えている。</p><div class="wallbox tail"><p class="wall" data-k="rain"></p></div></div>
+  <p class="cap">店主の文章より　<a href="#zine">買い取りの相談</a></p>
+  <div class="next"><a href="#s3">次は、お店のこと</a></div>
+ </section>
+
+ <section class="sec s3" id="s3"><div class="meta"><span>お店のこと</span><span>棚の数　四十二</span></div>
+  <div class="lay"><p class="big fade">月曜が休みの、<br>月曜舎です。</p><div class="wallbox tail"><p class="wall" data-k="trip"></p></div></div>
+  <p class="cap">店主の文章より</p>
+  <div class="next"><a href="#zine">次は、お店への行き方</a></div>
+ </section>
+</main>
+
+<style>
+.zine{background:#111;color:#eeeeec}
+.zin{max-width:1400px;margin:0 auto;padding:80px 24px 90px}
+.zine .big{font-size:clamp(48px,10vw,150px);margin:0 0 28px}
+.zine .row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
+.sign{background:#eeeeec;color:#111;aspect-ratio:2/3;max-width:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;writing-mode:vertical-rl;font-family:"Shippori Mincho B1",serif}.sign span{font-size:18px}.sign b{font-size:64px;font-weight:800;letter-spacing:.1em}
+.cover{margin:0}.cover img{width:100%;max-width:340px;display:block;box-shadow:0 30px 60px rgba(0,0,0,.55),0 2px 0 rgba(255,255,255,.06)}
+.cover figcaption{font-size:12px;color:#8d8d90;margin-top:14px}
+@media(max-width:1000px){.zine .row{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.toc{grid-column:1/-1}}
+.zine p{font-size:16px;line-height:2;color:#c8c8c5;margin:0 0 26px;max-width:32em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;text-decoration:none;font-size:15px;border:1px solid #eeeeec}
+.btn.k{background:#eeeeec;color:#111}
+.toc{font-size:12.5px;line-height:2.1;color:#9a9a9c;text-align:justify}
+.toc b{color:#eeeeec;font-weight:500}
+.small{font-size:12px;color:#8d8d90;margin-top:16px}
+@media(max-width:700px){.zine .row{grid-template-columns:1fr}.sign{max-width:180px}.sign b{font-size:46px}}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:26px 24px 40px;font-size:12px;color:var(--sub)}
+</style>
+<section class="zine" id="zine"><div class="zin">
+ <p class="big fade">続きは、<br>棚の前で。</p>
+ <div class="row"><div class="sign"><span>古書</span><b>月曜舎</b></div>
+  <div><p>坂の途中、古い建物の二階。急な階段をのぼった先の木の扉です。営業は12時から19時ごろまで、月曜定休。立ち読みも、椅子での読書も歓迎です。</p>
+   <div class="btns"><a class="btn k" href="#zine">お店までの道</a><a class="btn" href="#zine">買い取りの相談</a><a class="btn" href="#zine">Instagram</a></div>
+   <div class="small">〒000-0000　○○市○○町0-0-0 2F　TEL 00-0000-0000</div></div>
+  <p class="toc" id="toc"></p>
+ </div>
+</div></section>
+
+<style>
+.prof{max-width:1100px;margin:0 auto;padding:72px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:start;border-bottom:2px solid var(--line)}
+.prof .ph{display:flex;gap:10px}.stamp{width:150px;aspect-ratio:2/3;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-family:"Shippori Mincho B1",serif;font-size:34px;font-weight:800;letter-spacing:.3em}
+.prof img{width:150px;aspect-ratio:2/3;object-fit:cover;display:block}
+.prof .big{font-size:clamp(26px,3vw,38px);margin:0 0 18px}
+.prof .wall{max-width:34em;font-size:14px;line-height:2.1}
+.prof .cap{margin-top:14px}
+@media(max-width:700px){.prof{grid-template-columns:1fr;gap:24px}.prof img{width:120px}}
+.fade .ln{display:block;overflow:hidden;padding:.04em}
+.fade .ln>span{display:block;transform:translateY(110%);transition:transform 1.3s cubic-bezier(.16,.84,.24,1)}
+.v .fade .ln>span{transform:translateY(-110%)}
+.fade.in .ln>span{transform:none}
+</style>
+<section class="prof" id="prof">
+ <div class="ph"><div class="stamp"><span>店主</span></div></div>
+ <div><p class="big fade">店主は、<br>ひとりです。</p>
+  <p class="wall">古書 月曜舎の店主。会社勤めをしながら週末に古本を集めていたら、部屋の床が抜けそうになったので店を開いた。好きな棚は「最後の一行がいい本」。棚の入れ替えの日は、手伝ってくれる常連さんにいつも助けられている。</p>
+  <p class="cap">店名・人物・文章はすべて見本用の架空のものです。</p></div>
+</section>
+<footer><span class="en">Getsuyosha Books</span><span>店名・人物・文章はすべて見本用の架空のものです。</span></footer>
+
+<script>
+{
+const D={"cap": "月曜舎の棚には、値札の横に小さな紙が挟んである。前の持ち主が引いた線や、余白の書き込みが残っている本には、その旨を書いておくことにしている。最初は断り書きのつもりだった。ところが、それを目当てに来るお客さんが少しずつ増えた。他人の線引きを追いかけながら読むのが好きなのだという。どこで立ち止まり、どこに丸をつけ、どこで鉛筆を置いたのか。線の濃さで、その人がその日どれくらい疲れていたのかまでわかる気がする、と言った人もいた。古本屋をはじめて九年になるけれど、本というものは、だいたい二度めに読まれるのだと思う。一度めは持ち主に、二度めはこの店で出会う誰かに。だから棚は、なるべく探しにくく並べている。作家の名前順でも、ジャンル順でもない。雨の日に読みたい本、手紙が出てくる本、台所で読みたい本。店に入ってきた人が、探していた本ではなく、探していなかった本の前で足を止めるように。それがこの店のたったひとつの仕事だと思っている。レジの横には、今週いちばん長く立ち読みされた本を一冊だけ置く。立ち読みは歓迎だ。座って読める椅子も三脚ある。窓際の一脚は午後になると日が当たりすぎるので、夏はすだれを下ろす。冬はそこがいちばんの特等席になる。値段は、状態と、店主がその本をどれくらい好きかで決めている。好きな本ほど安くなってしまうのは、早く誰かに読んでほしいからだ。商売としては間違っているのかもしれない。それでも、九年間なんとか続いている。探していない本に、会いにきてください。", "rain": "本を売りにくる人は、たいてい少しだけ申し訳なさそうな顔をしている。手放すことを、本に謝っているような顔だ。引っ越しの前の日だったり、家族の本を片付けにきたりと、事情はそれぞれ違う。紙袋から一冊ずつ取り出して、カウンターに並べてもらう。その並べ方にも、人柄が出る。大事なものを最後に出す人もいれば、最初に出してさっさと済ませたい人もいる。値段をつけながら、私はできるだけその本の話を聞くようにしている。どこで買ったのか、何度読んだのか、どうして今日なのか。話してくれる人もいるし、黙っている人もいる。黙っている人の本には、たいてい栞が挟まったままになっている。電車の切符、映画の半券、誰かからの短い手紙。気づいたものは返すようにしているけれど、返さなくていいと言われることもある。そういう栞は、本と一緒に棚に戻す。次の誰かが見つけたら、それはそれで物語になるからだ。買い取りの値段は、正直に言って高くない。ただ、どの本をどの棚に並べるかは、売ってくれた人の話を聞いてから決める。台所の本棚から来た料理の本は、台所の棚へ。旅先で買った詩集は、旅の棚へ。そうすると不思議なことに、その本はすぐに次の持ち主を見つける。本にも帰り道があるのだと思う。手放す日のことを、本はちゃんと覚えている。だからこそ、ここで少しだけ休ませてから、次の家へ送り出したい。重い荷物になりそうなら、出張での買い取りも受け付けている。段ボール三箱分くらいまでなら、軽トラックで伺います。", "trip": "店を開けるのは、昼の十二時。閉めるのは、だいたい夜の七時で、読みかけの本がきりのいいところまで来たら閉める。月曜は定休日なのに、店の名前は月曜舎という。開店の準備をしていた月曜日に、名前が決まらないまま看板屋さんに電話をしたら、とりあえず今日の曜日で、と言ってしまったのがはじまりだ。今ではそれも気に入っている。休みの日の名前をした店なのだから、ここでは少しくらいぼんやりしていてもいい。坂の途中の古い建物の二階にあって、階段は少し急だ。のぼりきったところに、木の扉がある。扉を開けると、紙とほこりと、少しだけ珈琲の匂いがする。店主が飲んでいるだけで、お店では出していない。ごめんなさい。棚の数は全部で四十二。そのうち十二の棚は、季節ごとに中身を入れ替えている。春は手紙の棚、夏は海の棚、秋は台所の棚、冬は眠る前の棚。入れ替えの日は、常連さんが手伝いにきてくれることもある。お礼に、好きな本を一冊選んでもらう。本を選ぶのに、正しい方法なんてない。背表紙の色で選んでもいいし、題名の響きで選んでもいい。最初の一行だけ読んで決めてもいいし、最後の一行を読んでから決めてもいい。迷ったら、店主に声をかけてください。あなたが最近どんな一日を過ごしたか、ひとつだけ教えてもらえたら、それに合いそうな一冊を一緒に探します。外れても、怒らないでください。次に来たときに、また別の一冊を探しましょう。", "titles": ["雨の日の棚", "手紙が出てくる本", "台所で読みたい本", "海の棚", "眠る前の棚", "旅先で買われた詩集", "線引きのある本", "栞が挟まっていた本", "子どもの頃に読んだ本", "誰かに贈りたい本", "表紙で選ぶ棚", "最後の一行がいい本"]};
+document.getElementById('toc').innerHTML=D.titles.map(t=>'<b>'+t.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')+'</b>').join('　／　');
+const root=document.getElementById('root'),bv=document.getElementById('bv'),bh=document.getElementById('bh');
+document.querySelectorAll('.fade').forEach(el=>{el.innerHTML=el.innerHTML.split(/<br\s*\/?>/).map((x,i)=>'<span class="ln"><span style="transition-delay:'+(i*0.14)+'s">'+x+'</span></span>').join('')});
+function fit(){document.querySelectorAll('.wall[data-k]').forEach(p=>{const t=D[p.dataset.k];const box=p.parentElement;const tail=box.classList.contains('tail');const v=root.className==='v';
+ box.classList.remove('hb');p.style.width=v?'max-content':'';p.textContent=t;const W=box.clientWidth;
+ if(p.scrollWidth<=W+1){p.style.width='';return}
+ box.classList.add('hb');let lo=0,hi=t.length;
+ const show=n=>{p.textContent=tail?t.slice(t.length-n):t.slice(0,n)};
+ while(lo<hi){const m=(lo+hi+1)>>1;show(m);if(p.scrollWidth<=W+1)lo=m;else hi=m-1}
+ show(lo)})}
+function set(m){root.className=m;bv.setAttribute('aria-pressed',m==='v');bh.setAttribute('aria-pressed',m==='h');try{localStorage.setItem('kumi',m)}catch(e){}fit()}
+bv.addEventListener('click',()=>set('v'));bh.addEventListener('click',()=>set('h'));
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(fit,150)});
+let m='h';try{m=localStorage.getItem('kumi')||'h'}catch(e){}set(m);
+document.fonts&&document.fonts.ready.then(fit);
+const fades=[...document.querySelectorAll('.fade')];let tick=false;
+function check(){tick=false;const H=innerHeight;fades.forEach(el=>{if(el.classList.contains('in'))return;const r=el.getBoundingClientRect();if(r.top<H*0.85&&r.bottom>0)el.classList.add('in')})}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(check)}},{passive:true});setTimeout(check,350);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)fades.forEach(el=>el.classList.add('in'));
+const go=document.getElementById('go'),zine=document.getElementById('zine');
+addEventListener('scroll',()=>{go.classList.toggle('hide',zine.getBoundingClientRect().top<innerHeight*0.9)},{passive:true});
+}
+</script>
+</body></html>
