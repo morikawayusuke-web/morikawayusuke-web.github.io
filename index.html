@@ -162,6 +162,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 /* works grid */
 .wg2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.wg3{grid-template-columns:1fr 1fr 1fr;gap:32px}
+.wg3 .wt h3{font-size:19px}.wg3 .wt .no{font-size:34px}.wg3 .wk p{font-size:13.5px}
 .wk .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}
 .wt{display:flex;gap:16px;align-items:center;margin-top:18px}
 .wt .no{font-family:Inter;font-weight:800;font-size:40px;line-height:1;-webkit-text-stroke:1.5px var(--ink);color:transparent}
@@ -243,7 +245,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .slips{grid-template-columns:1fr}
  .slip{border-right:0;border-bottom:1px solid var(--ink);min-height:290px}
  .slip:last-child{border-bottom:0}
- .wg2{grid-template-columns:1fr;gap:48px}
+ .wg2,.wg3{grid-template-columns:1fr;gap:48px}
  .work.rev .shot{order:0}
  .about .body{grid-template-columns:1fr;gap:28px}
  .about .body .av{width:150px}
@@ -298,22 +300,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div></section>
 
 <section class="s" id="works"><div class="wrap">
- <div class="sh"><div class="k"><b>02</b>WORKS</div><div><h2>見本</h2><p>どちらも架空の会社・お店を想定してつくった、実際に動くページです。</p></div></div>
- <div class="wg2">
+ <div class="sh"><div class="k"><b>02</b>WORKS</div><div><h2>見本</h2><p>いずれも架空の会社・お店を想定してつくった、実際に動くページです。</p></div></div>
+ <div class="wg2 wg3">
+  <div class="wk">
+   <a class="shot" href="works/fieldnotes/" target="_blank" rel="noopener"><div class="bar"><i></i>Field Notes Roasting Co.（架空）</div><img src="img/w_fieldnotes.jpg" alt="架空のスペシャルティコーヒー店・Field Notes Roasting Co.のホームページ" loading="lazy"></a>
+   <div class="wt"><span class="no">01</span><div><h3>Field Notes</h3><span class="tag">浅煎り専門のコーヒーロースター</span></div></div>
+   <p>農園を歩いた記録＝「フィールドノート」を軸に、スクロールに合わせて産地の物語が進む1ページ。</p>
+   <a class="lk" href="works/fieldnotes/" target="_blank" rel="noopener">ページを見る →</a>
+  </div>
   <div class="wk">
    <a class="shot" href="works/asanagi/" target="_blank" rel="noopener"><div class="bar"><i></i>朝凪製作所（架空）</div><img src="img/w_asanagi.jpg" alt="架空の製造メーカー・朝凪製作所のトップページ" loading="lazy"></a>
-   <div class="wt"><span class="no">01</span><div><h3>朝凪製作所</h3><span class="tag">製造メーカーのコーポレートサイト</span></div></div>
+   <div class="wt"><span class="no">02</span><div><h3>朝凪製作所</h3><span class="tag">製造メーカーのコーポレートサイト</span></div></div>
    <p>「図面がなくても相談できる」「設計から組立まで一社で」が、最初の画面で伝わる構成に。</p>
    <a class="lk" href="works/asanagi/" target="_blank" rel="noopener">ページを見る（PC表示）→</a>
   </div>
   <div class="wk">
    <a class="shot" href="works/getsuyosha/" target="_blank" rel="noopener"><div class="bar"><i></i>古書 月曜舎（架空）</div><img src="img/w_getsuyosha.jpg" alt="架空の古書店・月曜舎のホームページ" loading="lazy"></a>
-   <div class="wt"><span class="no">02</span><div><h3>古書 月曜舎</h3><span class="tag">個人で営む古書店の、1ページのホームページ</span></div></div>
+   <div class="wt"><span class="no">03</span><div><h3>古書 月曜舎</h3><span class="tag">個人で営む古書店の1ページサイト</span></div></div>
    <p>店主の文章そのものを主役に。縦組み・横組みを切り替えられ、文字の並びで店の空気を伝えます。</p>
    <a class="lk" href="works/getsuyosha/" target="_blank" rel="noopener">ページを見る →</a>
   </div>
  </div>
- <p class="fic">※見本の会社・お店・文章・数字はすべて架空のものです。写真は商用利用可能なフリー素材を使用しています。</p>
+ <p class="fic">※見本の会社・お店・文章・数字はすべて架空のものです。写真は商用利用可能なフリー素材、またはAIで生成したものです。</p>
 </div></section>
 
 
