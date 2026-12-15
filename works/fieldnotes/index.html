@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field Notes Roasting Co. — Written at the source</title>
+<meta name="claude:search" content="A one-page website design sample for a fictional light-roast specialty coffee roaster. Visitors scroll through farm field notes, producer stories, current coffee lots and roastery information. Full-bleed farm photography, bold uppercase sans headings and slow cinematic reveal animations, in the style of a premium roaster or hotel website.">
+<meta name="description" content="浅煎りのスペシャルティコーヒー専門ロースター。農園を歩き、生産者と言葉を交わして選んだロットだけを焙煎しています。（架空ブランドのデザイン見本）">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:"Cormorant";src:url(font/cormorant.woff) format("woff");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(font/cormorant-italic.woff) format("woff");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(font/jost.woff) format("woff");font-weight:300 600;font-display:swap}
+:root{
+  --ivory:#efede8;--paper:#e4e1da;--ink:#111110;--soft:#4f4d48;--line:rgba(17,17,16,.18);
+  --gold:#b4472a;--forest:#171915;
+  --serif:"Jost","Noto Sans JP","Noto Sans CJK JP",sans-serif;
+  --jp:"Noto Sans JP","Noto Sans CJK JP",sans-serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.19,.7,.12,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:var(--jp);font-weight:400;font-size:15px;line-height:2;letter-spacing:.03em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.label{font-family:var(--sans);font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+.wrap{width:min(1180px,88vw);margin:0 auto}
+
+/* ---------- intro ---------- */
+.intro{position:fixed;inset:0;z-index:100;background:var(--forest);color:var(--ivory);display:grid;place-items:center;transition:transform 1.4s var(--ease) .1s}
+.intro .mark{text-align:center}
+.intro .mark b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(30px,4vw,46px);letter-spacing:.34em;padding-left:.34em;opacity:0;transform:translateY(12px);transition:1.2s var(--ease)}
+.intro .mark i{display:block;height:1px;background:var(--gold);width:0;margin:18px auto;transition:width 1.2s var(--ease) .35s}
+.intro .mark span{opacity:0;transition:opacity 1s ease .7s}
+.intro.on .mark b{opacity:1;transform:none}.intro.on .mark i{width:120px}.intro.on .mark span{opacity:.7}
+.intro.out{transform:translateY(-100%)}
+html:not(.js) .intro{display:none}
+
+/* ---------- header ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:50;height:84px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 4vw;color:var(--ivory);transition:background .6s ease,color .6s ease,transform .7s var(--ease),height .6s var(--ease)}
+header.solid{background:rgba(245,241,233,.94);backdrop-filter:blur(10px);color:var(--ink);height:68px;border-bottom:1px solid var(--line)}
+header.hide{transform:translateY(-100%)}
+header .logo{font-family:var(--serif);font-size:21px;letter-spacing:.32em;font-weight:400;text-align:center;padding-left:.32em}
+header .logo small{display:block;font-family:var(--sans);font-size:8.5px;letter-spacing:.5em;opacity:.7;line-height:1;margin-top:2px}
+header nav{display:flex;gap:34px}
+header nav:last-child{justify-content:flex-end}
+header nav a{position:relative;padding:6px 0}
+header nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
+header nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.burger{display:none;width:28px;height:12px;position:relative;background:none;border:0;color:inherit;cursor:pointer}
+.burger::before,.burger::after{content:"";position:absolute;left:0;right:0;height:1px;background:currentColor}
+.burger::before{top:0}.burger::after{bottom:0}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;color:var(--ivory)}
+.hero .bg{position:absolute;inset:0;transform:scale(1.12);transition:transform 9s cubic-bezier(.2,.6,.2,1)}
+.hero.go .bg{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,18,.42) 0%,rgba(20,22,18,.08) 38%,rgba(20,22,18,.55) 100%)}
+.hero .copy{position:absolute;left:0;right:0;bottom:15vh;z-index:2;text-align:center;padding:0 6vw}
+.hero h1{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(44px,7.4vw,112px);line-height:1;letter-spacing:.01em}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em .08em}
+.hero h1 .w span{display:inline-block;transform:translateY(110%);transition:transform 1.6s var(--ease)}
+.hero.go h1 .w span{transform:none}
+.hero p{margin-top:26px;font-size:clamp(13px,1.2vw,16px);letter-spacing:.2em;opacity:0;transition:opacity 1.6s ease 1.1s}
+.hero.go p{opacity:.92}
+.sp{display:none}
+.hero .meta{position:absolute;z-index:2;left:4vw;bottom:5vh;opacity:.8}
+.scroll{position:absolute;z-index:2;right:4vw;bottom:5vh;display:flex;align-items:center;gap:14px;opacity:.85}
+.scroll i{display:block;width:60px;height:1px;background:rgba(245,241,233,.35);position:relative;overflow:hidden}
+.scroll i::after{content:"";position:absolute;inset:0;background:var(--ivory);animation:sl 2.6s var(--ease) infinite}
+@keyframes sl{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+
+/* ---------- reveal utilities ---------- */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1.4s var(--ease),transform 1.4s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+.js .clip{clip-path:inset(12% 8% 12% 8%);transition:clip-path 1.8s var(--ease)}
+.js .clip img{transform:scale(1.18);transition:transform 2.4s var(--ease)}
+.js .clip.in{clip-path:inset(0 0 0 0)}
+.js .clip.in img{transform:scale(1)}
+
+/* ---------- philosophy ---------- */
+.philo{padding:200px 0 180px;text-align:center}
+.philo .label{color:var(--gold)}
+.philo blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(30px,4vw,58px);line-height:1.22;margin:42px auto 56px;max-width:15em;letter-spacing:.005em}
+.philo blockquote em{font-style:italic;color:var(--gold)}
+.philo .ln{display:block;overflow:hidden}
+.philo .ln span{display:block}
+.js .philo .ln span{transform:translateY(105%);transition:transform 1.5s var(--ease)}
+.js .philo blockquote.in .ln span{transform:none}
+.js .philo blockquote.in .ln:nth-child(2) span{transition-delay:.12s}
+.js .philo blockquote.in .ln:nth-child(3) span{transition-delay:.24s}
+.philo .body{max-width:30em;margin:0 auto;color:var(--soft)}
+.rule{width:1px;height:90px;background:var(--line);margin:70px auto 0}
+
+/* ---------- field notes (sticky) ---------- */
+.notes{display:grid;grid-template-columns:1.05fr 1fr;gap:0;position:relative;background:var(--paper)}
+.notes .pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.notes .pin figure{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.notes .pin figure img{transform:scale(1.08);transition:transform 6s cubic-bezier(.2,.6,.2,1)}
+.notes .pin figure.on{opacity:1}
+.notes .pin figure.on img{transform:scale(1)}
+.notes .pin .cap{position:absolute;left:36px;bottom:32px;color:var(--ivory);z-index:2;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.notes .list{padding:0 7vw 0 6vw}
+.notes .head{padding:160px 0 40px}
+.notes .head .label{color:var(--gold)}
+.notes h2{font-family:var(--serif);font-weight:300;font-size:clamp(38px,4.4vw,64px);line-height:1.05;margin-top:22px}
+.notes h2 em{font-style:italic}
+.entry{min-height:82vh;padding:70px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.entry:last-child{min-height:90vh}
+.entry .coord{display:flex;justify-content:space-between;gap:20px;color:var(--soft)}
+.entry h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1.2;margin:26px 0 8px}
+.entry h3 + .label{color:var(--gold);margin-bottom:28px}
+.entry p{color:var(--soft);max-width:28em}
+.entry .hand{margin-top:34px;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.6;color:var(--ink);border-left:1px solid var(--gold);padding-left:22px;max-width:24em}
+.entry .hand small{display:block;font-family:var(--sans);font-style:normal;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+
+/* ---------- parallax band ---------- */
+.band{position:relative;height:110vh;overflow:hidden;color:var(--ivory)}
+.band .bg{position:absolute;left:0;right:0;top:-12%;height:124%;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:rgba(18,22,18,.38)}
+.band .q{position:absolute;inset:0;z-index:2;display:grid;place-content:center;text-align:center;padding:0 8vw}
+.band .q p{font-family:var(--jp);font-weight:300;font-size:clamp(22px,2.6vw,36px);letter-spacing:.18em;line-height:1.9}
+.band .q span{display:block;margin-top:34px}
+
+/* ---------- lots ---------- */
+.lots{padding:180px 0 160px}
+.lots .top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:70px}
+.lots .top .label{color:var(--gold)}
+.lots h2{font-family:var(--serif);font-weight:300;font-size:clamp(38px,4.4vw,64px);line-height:1.05;margin-top:22px}
+.lots h2 em{font-style:italic}
+.lots .top p{max-width:24em;color:var(--soft)}
+.ctrl{display:flex;gap:10px;margin-top:22px}
+.ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:16px;transition:background .5s ease,color .5s ease,border-color .5s ease}
+.ctrl button:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.rail{scroll-padding-inline:6vw;display:grid;grid-auto-flow:column;grid-auto-columns:min(400px,80vw);gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 6vw 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.lot{scroll-snap-align:start;background:#fbf8f2;border:1px solid var(--line);padding:38px 34px 34px;display:flex;flex-direction:column;min-height:540px;position:relative;transition:transform .9s var(--ease),box-shadow .9s var(--ease)}
+.lot:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(29,27,23,.35)}
+.lot .no{display:flex;justify-content:space-between;color:var(--soft)}
+.lot h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.08;margin:38px 0 6px}
+.lot h3 em{font-style:italic}
+.lot .farm{color:var(--soft);font-size:13px}
+.lot dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:30px 0;font-size:13px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lot dt{font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft);padding-top:5px}
+.lot .taste{font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.45}
+.lot .foot{margin-top:auto;padding-top:28px;display:flex;justify-content:space-between;align-items:center}
+.lot .price{font-family:var(--serif);font-size:24px}
+.lot .price small{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--soft);margin-left:6px}
+.lot .tag{position:absolute;top:-1px;right:-1px;background:var(--forest);color:var(--ivory);padding:7px 12px}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;padding:14px 0;position:relative}
+.btn::after{content:"";position:absolute;left:0;bottom:6px;width:100%;height:1px;background:currentColor;transform-origin:left;transition:transform .7s var(--ease)}
+.btn:hover::after{transform:scaleX(.35)}
+.btn i{font-style:normal;transition:transform .7s var(--ease)}
+.btn:hover i{transform:translateX(6px)}
+
+/* ---------- roast ---------- */
+.roast{padding:40px 0 200px}
+.roast .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
+.roast .a{grid-column:1/9;aspect-ratio:16/10}
+.roast .b{grid-column:9/13;aspect-ratio:4/5;margin-bottom:-120px}
+.roast .txt{grid-column:2/8;margin-top:90px}
+.roast .txt .label{color:var(--gold)}
+.roast h2{font-family:var(--serif);font-weight:300;font-size:clamp(36px,4vw,58px);line-height:1.08;margin:22px 0 30px}
+.roast h2 em{font-style:italic}
+.roast .txt p{color:var(--soft);max-width:30em}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px;border-top:1px solid var(--line);padding-top:30px}
+.nums b{display:block;font-family:var(--serif);font-weight:300;font-size:46px;line-height:1}
+.nums span{font-size:12px;color:var(--soft)}
+
+/* ---------- visit ---------- */
+.visit{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--forest);color:var(--ivory)}
+.visit .img{overflow:hidden}
+.visit .img img{transform:scale(1.06);transition:transform 2s var(--ease)}
+.visit:hover .img img{transform:scale(1)}
+.visit .vin{padding:clamp(60px,9vw,140px) clamp(30px,7vw,110px);display:flex;flex-direction:column;justify-content:center}
+.visit .label{color:var(--gold)}
+.visit h2{font-family:var(--serif);font-weight:300;font-size:clamp(38px,4.4vw,64px);line-height:1.05;margin:22px 0 34px}
+.visit h2 em{font-style:italic}
+.visit p{opacity:.82;max-width:26em}
+.visit table{margin-top:44px;border-collapse:collapse;width:100%;max-width:420px;font-size:13px}
+.visit td{padding:13px 0;border-top:1px solid rgba(245,241,233,.18)}
+.visit td:first-child{font-family:var(--sans);font-size:10px;letter-spacing:.26em;text-transform:uppercase;opacity:.65;width:38%}
+.visit .btn{margin-top:40px;align-self:flex-start}
+
+/* ---------- letters ---------- */
+.letters{padding:180px 0;display:grid;grid-template-columns:5fr 6fr;gap:8vw;align-items:center}
+.letters .img{aspect-ratio:4/5}
+.letters .label{color:var(--gold)}
+.letters h2{font-family:var(--serif);font-weight:300;font-size:clamp(36px,4vw,58px);line-height:1.08;margin:22px 0 30px}
+.letters h2 em{font-style:italic}
+.letters p{color:var(--soft);max-width:28em}
+form{margin-top:48px;display:flex;border-bottom:1px solid var(--ink);max-width:460px}
+form input{flex:1;background:none;border:0;padding:16px 0;font-family:var(--jp);font-size:14px;color:var(--ink);outline:none}
+form button{background:none;border:0;font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
+.thanks{margin-top:16px;font-size:12px;color:var(--gold);min-height:1em}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:var(--ivory);padding:110px 0 46px}
+footer .big{font-family:var(--serif);font-weight:300;font-size:clamp(40px,9vw,140px);letter-spacing:.06em;line-height:1;text-align:center;white-space:nowrap}
+footer .big em{font-style:italic;color:var(--gold)}
+footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-top:90px;padding-top:28px;border-top:1px solid rgba(245,241,233,.16);opacity:.75}
+footer .row nav{display:flex;gap:28px}
+footer .note{margin-top:26px;font-size:11px;opacity:.5;text-align:center;letter-spacing:.06em}
+
+/* ---------- menu overlay ---------- */
+.menu{position:fixed;inset:0;z-index:60;background:var(--forest);color:var(--ivory);display:grid;place-content:center;text-align:center;clip-path:inset(0 0 100% 0);transition:clip-path 1s var(--ease)}
+.menu.open{clip-path:inset(0)}
+.menu a{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(34px,6vw,64px);line-height:1.5}
+.menu a em{font-style:italic}
+.menu .x{position:absolute;top:28px;right:4vw;background:none;border:0;color:inherit;cursor:pointer}
+
+
+/* ===== v2: stronger, sans display ===== */
+h1,h2,h3,.philo blockquote,footer .big,.intro .mark b,header .logo,.menu a,.lot h3,.nums b,.lot .price{font-family:var(--serif)!important;text-transform:uppercase;font-style:normal!important}
+h1 em,h2 em,h3 em,blockquote em,.big em,.menu a em{font-style:normal!important;color:var(--gold)}
+.hero h1{font-weight:600;letter-spacing:-.01em;font-size:clamp(46px,8.6vw,138px);line-height:.92}
+.hero h1 .w{padding:0 .03em .06em}
+.philo blockquote{font-weight:600;font-size:clamp(26px,3.9vw,58px);line-height:1.04;letter-spacing:-.01em;max-width:18em}
+.notes h2,.lots h2,.roast h2,.visit h2,.letters h2{font-weight:600;font-size:clamp(40px,5vw,76px);line-height:.96;letter-spacing:-.01em}
+.entry h3{font-family:var(--jp)!important;text-transform:none;font-weight:700;font-size:clamp(24px,2.3vw,32px);line-height:1.45;letter-spacing:.02em}
+.entry .hand{font-family:var(--serif);font-style:normal;font-size:18px;font-weight:500;line-height:1.5;border-left:3px solid var(--gold)}
+.lot h3{font-weight:600;font-size:30px;line-height:1;letter-spacing:0}
+.lot .taste{font-family:var(--serif);font-style:normal;font-weight:500;font-size:19px;text-transform:uppercase;letter-spacing:.02em;line-height:1.35}
+.lot{background:#f7f6f2}
+.lot .tag{background:var(--gold)}
+.nums b{font-weight:600}
+footer .big{font-weight:700;letter-spacing:-.01em;font-size:clamp(46px,11vw,180px)}
+header .logo{font-weight:600;letter-spacing:.28em;font-size:19px}
+.intro .mark b{font-weight:600;letter-spacing:.3em}
+.band .q p{font-weight:700;letter-spacing:.14em}
+.philo .body,.notes .entry p,.lots .top p,.roast .txt p,.letters p{font-size:15.5px}
+.label{font-weight:500}
+.btn{font-weight:500}
+
+@media (max-width:900px){
+  header{height:66px;grid-template-columns:auto 1fr auto}
+  header nav{display:none}
+  .burger{display:block}
+  header .logo{font-size:17px}
+  .hero .meta{display:none}
+  .philo{padding:130px 0 110px}
+  .notes{grid-template-columns:1fr}
+  .notes .pin{position:sticky;top:0;height:52vh;z-index:2}
+  .notes .list{padding:0 7vw;position:relative;z-index:3;background:var(--paper)}
+  .notes .head{padding:80px 0 20px}
+  .entry,.entry:last-child{min-height:auto;padding:56px 0}
+  .band{height:80vh}
+  .lots{padding:120px 0 100px}
+  .lots .top{flex-direction:column;align-items:flex-start}
+  .lot{min-height:500px}
+  .roast{padding:20px 0 120px}
+  .roast .a{grid-column:1/13}
+  .roast .b{grid-column:6/13;margin:-90px 0 0}
+  .roast .txt{grid-column:1/13;margin-top:50px}
+  .visit{grid-template-columns:1fr;min-height:auto}
+  .hero h1{font-size:13vw;line-height:1.05}
+  .hero .copy{bottom:13vh}
+  .sp{display:inline}
+  .hero p{letter-spacing:.14em}
+  .visit .img{height:60vh}
+  .letters{grid-template-columns:1fr;padding:110px 0}
+  footer .row{flex-direction:column;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .js .rv,.js .clip{opacity:1;transform:none;clip-path:none}
+  .intro{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="intro" aria-hidden="true"><div class="mark"><b>FIELD NOTES</b><i></i><span class="label">Roasting Co.</span></div></div>
+
+<header id="hd">
+  <nav><a class="label" href="#notes">Field Notes</a><a class="label" href="#lots">Current Lots</a></nav>
+  <button class="burger" aria-label="メニュー" id="burger"></button>
+  <a class="logo" href="#top">FIELD NOTES<small>ROASTING CO.</small></a>
+  <nav><a class="label" href="#visit">Visit</a><a class="label" href="#letters">Letters</a></nav>
+</header>
+
+<div class="menu" id="menu">
+  <button class="x label" id="close">Close</button>
+  <a href="#notes"><em>Field</em> Notes</a><a href="#lots">Current <em>Lots</em></a><a href="#visit"><em>Visit</em></a><a href="#letters"><em>Letters</em></a>
+</div>
+
+<section class="hero" id="top">
+  <div class="bg"><img src="img/hero.jpg" alt="朝霧に包まれる、標高の高いコーヒー農園"></div>
+  <div class="copy">
+    <h1><span class="w"><span>Written</span></span> <span class="w"><span>at</span></span> <span class="w"><span>the</span></span> <span class="w"><span>source.</span></span></h1>
+    <p>標高1,700mの朝から、<br class="sp">一杯まで。</p>
+  </div>
+  <div class="meta label">Light roast &nbsp;·&nbsp; Single lots &nbsp;·&nbsp; Tokyo</div>
+  <a class="scroll label" href="#philosophy"><i></i>Scroll</a>
+</section>
+
+<section class="philo wrap" id="philosophy">
+  <div class="label rv">Our Philosophy</div>
+  <blockquote class="rvq">
+    <span class="ln"><span>We roast only what</span></span>
+    <span class="ln"><span>we have <em>walked through</em>,</span></span>
+    <span class="ln"><span>and tasted at its origin.</span></span>
+  </blockquote>
+  <p class="body rv">自分の足で歩いた農園の豆だけを焼く。<br>摘まれた斜面と、その朝の記録を添えて。</p>
+  <div class="rule rv"></div>
+</section>
+
+<section class="notes" id="notes">
+  <div class="pin" id="pin">
+    <figure class="on" data-i="0"><img src="img/pickers.jpg" alt="霧の斜面でチェリーを摘む人たち"></figure>
+    <figure data-i="1"><img src="img/producer.jpg" alt="農園に立つ生産者"></figure>
+    <figure data-i="2"><img src="img/beds.jpg" alt="アフリカンベッドで乾燥されるコーヒー"></figure>
+    <div class="cap label" id="cap">Note 01 — The pickers</div>
+  </div>
+  <div class="list">
+    <div class="head">
+      <div class="label rv">The Field Notes</div>
+      <h2 class="rv d1">Every lot begins<br>as a <em>page</em>.</h2>
+    </div>
+    <article class="entry" data-i="0">
+      <div class="coord label"><span>Note 01 · Boquete, Panama</span><span>1,750 m</span></div>
+      <h3 class="rv">完熟だけを、<br>三度に分けて摘む。</h3>
+      <div class="label rv d1">Gesha · Harvest, February</div>
+      <p class="rv d2">同じ枝でも、熟す日は違う。ひと月に三度、同じ木を巡る。訪ねた朝、斜面にはまだ霧。</p>
+      <div class="hand rv d3">“The slower we pick, the sweeter the cup.”<small>— Producer, Finca Las Nubes</small></div>
+    </article>
+    <article class="entry" data-i="1">
+      <div class="coord label"><span>Note 02 · Huila, Colombia</span><span>1,920 m</span></div>
+      <h3 class="rv">顔を知っている人から、<br>買う。</h3>
+      <div class="label rv d1">Sidra · Direct trade since 2021</div>
+      <p class="rv d2">値段は、品評会のスコアでなく毎年の対話で決める。雨の量、収穫の量、来年植える木の話。すべてここに記録する。</p>
+      <div class="hand rv d3">“Tell me how it tasted in Tokyo.”<small>— Producer, Finca El Mirador</small></div>
+    </article>
+    <article class="entry" data-i="2">
+      <div class="coord label"><span>Note 03 · Drying beds</span><span>21 days</span></div>
+      <h3 class="rv">甘さは、<br>乾燥の21日で決まる。</h3>
+      <div class="label rv d1">Natural &amp; Anaerobic · Raised beds</div>
+      <p class="rv d2">高床で、日に何度も返す。急げば濁り、遅れれば発酵が進む。その加減を、現地で一緒に確かめる。</p>
+      <div class="hand rv d3">“Patience is the only process we trust.”<small>— Field note, March</small></div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="band">
+  <div class="bg" data-par><img src="img/hands.jpg" alt="" style="object-position:50% 45%"></div>
+  <div class="q"><p class="rv">一杯の向こうに、<br>誰かの一日がある。</p><span class="label rv d1">Field Notes Roasting Co.</span></div>
+</section>
+
+<section class="lots" id="lots">
+  <div class="wrap top">
+    <div><div class="label rv">Current Lots</div><h2 class="rv d1">This season’s<br><em>pages</em>.</h2></div>
+    <div><p class="rv">今季焼くのは、この4ロットだけ。どれも数十キロの小ロット。なくなれば終わり。</p>
+      <div class="ctrl rv d1"><button id="prev" aria-label="前へ">←</button><button id="next" aria-label="次へ">→</button></div></div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="lot rv"><span class="tag label">Limited</span>
+      <div class="no label"><span>Lot 01</span><span>Panama</span></div>
+      <h3>Gesha <em>Washed</em></h3><div class="farm">Finca Las Nubes · Boquete</div>
+      <dl><dt>Altitude</dt><dd>1,750 m</dd><dt>Process</dt><dd>Washed</dd><dt>Roast</dt><dd>Very light</dd></dl>
+      <div class="taste">Jasmine, bergamot,<br>white peach.</div>
+      <div class="foot"><div class="price">¥6,800<small>/ 100g</small></div><a class="btn" href="#lots">Shop <i>→</i></a></div>
+    </article>
+    <article class="lot rv d1">
+      <div class="no label"><span>Lot 02</span><span>Colombia</span></div>
+      <h3>Sidra <em>Natural</em></h3><div class="farm">Finca El Mirador · Huila</div>
+      <dl><dt>Altitude</dt><dd>1,920 m</dd><dt>Process</dt><dd>Natural</dd><dt>Roast</dt><dd>Light</dd></dl>
+      <div class="taste">Red grape, hibiscus,<br>dark honey.</div>
+      <div class="foot"><div class="price">¥3,600<small>/ 100g</small></div><a class="btn" href="#lots">Shop <i>→</i></a></div>
+    </article>
+    <article class="lot rv d2"><span class="tag label">Competition lot</span>
+      <div class="no label"><span>Lot 03</span><span>Costa Rica</span></div>
+      <h3>Cup of <em>Excellence</em></h3><div class="farm">Micro-mill Alto Cielo · Tarrazú</div>
+      <dl><dt>Altitude</dt><dd>1,850 m</dd><dt>Process</dt><dd>Red honey</dd><dt>Roast</dt><dd>Light</dd></dl>
+      <div class="taste">Mandarin, cacao nib,<br>brown sugar.</div>
+      <div class="foot"><div class="price">¥4,800<small>/ 100g</small></div><a class="btn" href="#lots">Shop <i>→</i></a></div>
+    </article>
+    <article class="lot rv d3">
+      <div class="no label"><span>Lot 04</span><span>Ethiopia</span></div>
+      <h3>Guji <em>Anaerobic</em></h3><div class="farm">Washing station Hambela · Guji</div>
+      <dl><dt>Altitude</dt><dd>2,150 m</dd><dt>Process</dt><dd>Anaerobic natural</dd><dt>Roast</dt><dd>Light</dd></dl>
+      <div class="taste">Strawberry, lychee,<br>black tea.</div>
+      <div class="foot"><div class="price">¥2,900<small>/ 100g</small></div><a class="btn" href="#lots">Shop <i>→</i></a></div>
+    </article>
+  </div>
+</section>
+
+<section class="roast wrap" id="roast">
+  <div class="grid">
+    <figure class="a clip"><img src="img/cupping.jpg" alt="カッピングで味を確かめる"></figure>
+    <figure class="b clip"><img src="img/pour.jpg" alt="ハンドドリップで淹れる浅煎りのコーヒー"></figure>
+    <div class="txt">
+      <div class="label rv">The Roast</div>
+      <h2 class="rv d1">Roasted light,<br><em>on purpose</em>.</h2>
+      <p class="rv d2">浅く焼くのは、産地で感じた花と果実をそのまま届けるため。焼くたびにカップを取り、農園のノートと照らし合わせる。</p>
+      <div class="nums rv d3"><div><b data-count="4">0</b><span>今季のロット数</span></div><div><b data-count="11">0</b><span>訪れた農園</span></div><div><b data-count="1750" data-suffix="m">0</b><span>平均標高</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="img"><img src="img/bar.jpg" alt="焙煎所とテイスティングバー"></div>
+  <div class="vin">
+    <div class="label rv">Visit</div>
+    <h2 class="rv d1">The roastery<br>&amp; <em>tasting bar</em>.</h2>
+    <p class="rv d2">焙煎所の奥に、6席のバー。今日焼いたロットを、農園の話と一緒に。</p>
+    <table class="rv d3"><tr><td>Hours</td><td>10:00 – 18:00（火曜定休）</td></tr><tr><td>Seats</td><td>6 seats · 予約優先</td></tr><tr><td>Location</td><td>Tokyo</td></tr></table>
+    <a class="btn rv d3" href="#visit">Reserve a seat <i>→</i></a>
+  </div>
+</section>
+
+<section class="letters wrap" id="letters">
+  <figure class="img clip"><img src="img/notes.jpg" alt="浅煎りの豆と、農園で書いたノート"></figure>
+  <div>
+    <div class="label rv">Letters</div>
+    <h2 class="rv d1">Receive the<br><em>field notes</em>.</h2>
+    <p class="rv d2">新しいロットが届いたら、産地のノートをメールで。月に一度。</p>
+    <form class="rv d3" onsubmit="event.preventDefault();document.getElementById('thx').textContent='登録しました。（見本のため送信はされません）';this.reset()">
+      <input type="email" required placeholder="メールアドレス" aria-label="メールアドレス"><button>Subscribe</button>
+    </form>
+    <div class="thanks" id="thx"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="big">Field <em>Notes</em></div>
+    <div class="row label"><span>Field Notes Roasting Co. — Tokyo</span><nav><a href="#notes">Notes</a><a href="#lots">Lots</a><a href="#visit">Visit</a><a href="#letters">Letters</a></nav><span>© 2026</span></div>
+    <p class="note">このサイトは、森川 悠介が制作した架空ブランドのデザイン見本です。店舗・農園・商品はすべて架空のもので、写真はAI生成画像とUnsplashのフリー素材です。</p>
+  </div>
+</footer>
+
+<script>
+(()=>{
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const intro=document.querySelector('.intro'),hero=document.querySelector('.hero');
+const start=()=>{hero.classList.add('go')};
+let seen=false;try{seen=!!sessionStorage.getItem('fn-seen')}catch(e){}
+if(rm||seen){intro.remove();start()}
+else{requestAnimationFrame(()=>intro.classList.add('on'));
+  setTimeout(()=>{intro.classList.add('out');start()},1700);
+  setTimeout(()=>intro.remove(),3200);
+  try{sessionStorage.setItem('fn-seen','1')}catch(e){}}
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv,.clip,.rvq').forEach(el=>io.observe(el));
+
+/* header */
+const hd=document.getElementById('hd');let ly=0;
+const onScroll=()=>{const y=scrollY;hd.classList.toggle('solid',y>innerHeight*.8);
+  hd.classList.toggle('hide',y>innerHeight&&y>ly+4);if(y<ly-4)hd.classList.remove('hide');ly=y;};
+addEventListener('scroll',onScroll,{passive:true});
+
+/* sticky notes crossfade */
+const figs=[...document.querySelectorAll('#pin figure')],cap=document.getElementById('cap');
+const names=['Note 01 — The pickers','Note 02 — The producer','Note 03 — Drying beds'];
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=+e.target.dataset.i;
+  figs.forEach(f=>f.classList.toggle('on',+f.dataset.i===i));cap.textContent=names[i]}}),{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('.entry').forEach(e=>nio.observe(e));
+
+/* parallax */
+const par=[...document.querySelectorAll('[data-par]')];
+const tick=()=>{par.forEach(p=>{const r=p.parentElement.getBoundingClientRect();
+  if(r.bottom>0&&r.top<innerHeight){const k=(r.top+r.height/2-innerHeight/2)/innerHeight;p.style.transform=`translate3d(0,${k*-9}%,0)`}});requestAnimationFrame(tick)};
+if(!rm)tick();
+
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+  e.target.querySelectorAll('[data-count]').forEach(b=>{const t=+b.dataset.count,s=b.dataset.suffix||'',t0=performance.now(),d=1800;
+    const f=n=>{const p=Math.min(1,(n-t0)/d),v=Math.round(t*(1-Math.pow(1-p,4)));b.textContent=v.toLocaleString()+s;if(p<1)requestAnimationFrame(f)};rm?b.textContent=t.toLocaleString()+s:requestAnimationFrame(f)})}),{threshold:.4});
+document.querySelectorAll('.nums').forEach(n=>cio.observe(n));
+
+/* rail */
+const rail=document.getElementById('rail'),step=()=>rail.querySelector('.lot').offsetWidth+28;
+document.getElementById('next').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
+document.getElementById('prev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});
+let dn=false,sx,sl;rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none';rail.style.cursor='grabbing'});
+addEventListener('pointerup',()=>{if(!dn)return;dn=false;rail.style.scrollSnapType='';rail.style.cursor=''});
+addEventListener('pointermove',e=>{if(dn)rail.scrollLeft=sl-(e.clientX-sx)});
+
+/* menu */
+const menu=document.getElementById('menu');
+document.getElementById('burger').onclick=()=>menu.classList.add('open');
+document.getElementById('close').onclick=()=>menu.classList.remove('open');
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+})();
+</script>
+</body>
+</html>
