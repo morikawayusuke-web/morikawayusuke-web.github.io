@@ -65,16 +65,16 @@ h1.hl span{display:block;white-space:nowrap}
 .svc b i{font-style:normal;font-family:"Noto Sans JP";font-size:12px;font-weight:700;margin-left:2px}
 .svc b.t{font-family:"Noto Sans JP";font-size:16px;font-weight:700;line-height:1.9}
 /* headline motion: 飾るより、 drifts in soft and blurred; 伝・え・る are set down one by one, crisp */
-@media (prefers-reduced-motion:no-preference){
- h1.hl .l1{animation:soft .7s cubic-bezier(.25,.6,.3,1) .2s both}
- h1.hl .l2 i{display:inline-block;font-style:normal;animation:set .2s cubic-bezier(.2,.9,.25,1) both;animation-delay:calc(1.25s + var(--d) * .3s)}
- h1.hl .l2 i.dot{animation:dot .34s cubic-bezier(.3,1.6,.5,1) both;animation-delay:2.3s;transform-origin:30% 70%}
- .hero .row,.phones,.hero .svc,.eyebrow{animation:up .7s cubic-bezier(.25,.6,.3,1) both}
- .eyebrow{animation-delay:0s}
- .hero .row{animation-delay:2.65s}
- .phones{animation-delay:2.8s}
- .hero .svc{animation-delay:3s}
-}
+/* motion: JS adds .anim (unless reduced motion), then .go once the headline is on screen */
+html.anim h1.hl .l1{animation:soft .7s cubic-bezier(.25,.6,.3,1) .2s both}
+html.anim h1.hl .l2 i{display:inline-block;animation:set .2s cubic-bezier(.2,.9,.25,1) both;animation-delay:calc(1.25s + var(--d) * .3s)}
+html.anim h1.hl .l2 i.dot{animation:dot .34s cubic-bezier(.3,1.6,.5,1) both;animation-delay:2.3s;transform-origin:30% 70%}
+html.anim .hero .row,html.anim .phones,html.anim .hero .svc,html.anim .eyebrow{animation:up .7s cubic-bezier(.25,.6,.3,1) both}
+html.anim .eyebrow{animation-delay:0s}
+html.anim .hero .row{animation-delay:2.65s}
+html.anim .phones{animation-delay:2.8s}
+html.anim .hero .svc{animation-delay:3s}
+html.anim:not(.go) .hero *{animation-play-state:paused}
 h1.hl .l2 i{font-style:normal}
 @keyframes soft{from{opacity:0;filter:blur(14px);transform:translateX(-.08em)}to{opacity:1;filter:blur(0);transform:none}}
 @keyframes set{from{opacity:0;transform:translateY(-.12em) scale(1.18)}to{opacity:1;transform:none}}
@@ -88,6 +88,9 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .sh h2{font-weight:900;font-size:clamp(28px,3.6vw,44px);line-height:1.45;letter-spacing:.02em}
 .sh p{margin-top:18px;color:#3b3b3b;max-width:640px}
 /* one example */
+#words{--hair:#d3cab9;--sub:#776f62;background:#ece5d8;border-bottom:0}
+#words .ex-r p{color:#4f493f}
+
 .ex{border-top:1.5px solid var(--ink)}
 .ex-r{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:baseline;padding:36px 0;border-bottom:1px solid var(--hair)}
 .ex-r:last-child{border-bottom:0;padding-bottom:0}
@@ -279,7 +282,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .routes a{border-right:0;border-bottom:1px solid var(--ink);min-height:0}
  .routes a:last-child{border-bottom:0}
 }
-</style></head><body>
+</style>
+<script>(function(d){var h=d.documentElement,done=0;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)h.classList.add('anim');function go(){if(done)return;if(d.visibilityState!=='visible'){d.addEventListener('visibilitychange',go,{once:true});return}done=1;requestAnimationFrame(function(){requestAnimationFrame(function(){h.classList.add('go')})})}d.addEventListener('DOMContentLoaded',function(){var t=d.querySelector('h1.hl');setTimeout(go,4000);if(!t||!('IntersectionObserver' in window))return go();new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();go()}}).observe(t)})})(document)</script>
+</head><body>
 
 <header><div class="wrap">
  <a class="brand" href="#top"><b>森川悠介</b><span>WEB DESIGN</span></a>
