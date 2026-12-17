@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&text=%E6%A3%AE%E5%B7%9D%E6%82%A0%E4%BB%8B&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0d0d0d;--paper:#fff;--sub:#6a6a6a;--hair:#dcdcdc;--w:1160px}
+:root{--ink:#161616;--paper:#f8f6f1;--sub:#6b6862;--hair:#dedad2;--w:1160px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media (min-width:861px){html{scroll-snap-type:y proximity}section.s,.hero{scroll-snap-align:start}}
@@ -27,7 +27,7 @@ img{display:block;max-width:100%}
 body{word-break:auto-phrase}
 .bp{word-break:keep-all;overflow-wrap:anywhere}
 /* header */
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1.5px solid var(--ink)}
+header{position:sticky;top:0;z-index:10;background:rgba(248,246,241,.94);backdrop-filter:blur(6px);border-bottom:1.5px solid var(--ink)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{text-decoration:none;display:flex;align-items:baseline;gap:14px}
 .brand b{font-family:"Noto Serif JP",serif;font-size:20px;font-weight:700;letter-spacing:.12em}
@@ -40,14 +40,14 @@ nav a.cta{background:var(--ink);color:#fff;padding:7px 18px}
 .eyebrow{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.22em;font-family:Inter,"Noto Sans JP";color:var(--sub);border-bottom:1px solid var(--hair);padding-bottom:14px}
 h1.hl{font-weight:900;font-size:clamp(56px,11vw,150px);line-height:1.18;letter-spacing:.01em;margin-top:.42em}
 h1.hl span{display:block;white-space:nowrap}
-.hero .sub{font-size:clamp(17px,1.9vw,24px);font-weight:500;letter-spacing:.04em;margin-top:.9em}
-.hero .lead{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-top:40px;padding-bottom:48px;border-bottom:1.5px solid var(--ink)}
-.hero .lead p{max-width:600px;font-size:16.5px;color:#262626}
+.hero .sub{font-size:clamp(17px,1.9vw,24px);font-weight:500;letter-spacing:.04em}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:40px;padding-bottom:72px}
+.hb{padding:56px 0 0}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border:1.5px solid var(--ink);background:#fff;transition:.2s}
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border:1.5px solid var(--ink);background:transparent;transition:.2s}
 .btn.fill{background:var(--ink);color:#fff}
 .btn:hover{transform:translateY(-2px)}
-.svc{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--hair)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--hair)}
 .svc a{text-decoration:none;padding:16px 14px;border-right:1px solid var(--hair);display:flex;flex-direction:column;gap:2px}
 .svc a:first-child{padding-left:0}
 .svc a:last-child{border-right:0}
@@ -62,17 +62,17 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .sh .k b{display:block;font-size:44px;letter-spacing:0;line-height:1;font-weight:800;margin-bottom:10px}
 .sh h2{font-weight:900;font-size:clamp(28px,3.6vw,44px);line-height:1.45;letter-spacing:.02em}
 .sh p{margin-top:18px;color:#3b3b3b;max-width:640px}
-/* slips */
-.slips{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid var(--ink)}
-.slip{padding:30px 28px 30px;border-right:1px solid var(--ink);display:flex;flex-direction:column;min-height:330px}
-.slip:last-child{border-right:0}
-.slip .k{font-size:12px;letter-spacing:.12em;color:var(--sub);display:flex;justify-content:space-between}
-.slip .b{margin-top:56px;font-size:15px;font-weight:500;line-height:1.7;color:#6a6a6a}
-.slip .b i,.slip .a i{display:block;font-style:normal;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--sub);margin-bottom:6px}
-.slip .a i{color:var(--ink);margin-bottom:8px}
-.slip .b{word-break:keep-all;overflow-wrap:anywhere}
-.slip .a{font-size:24px;font-weight:900;line-height:1.45;margin:26px 0 32px;word-break:keep-all;overflow-wrap:anywhere}
-.slip .n{margin-top:auto;font-size:13px;color:var(--sub);line-height:1.8;border-top:1px dashed var(--hair);padding-top:12px}
+/* one example */
+.ex{border-top:1.5px solid var(--ink)}
+.ex-r{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:baseline;padding:36px 0;border-bottom:1px solid var(--hair)}
+.ex-r:last-child{border-bottom:0;padding-bottom:0}
+.ex-r i{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--sub)}
+.ex-r span{word-break:keep-all;overflow-wrap:anywhere}
+.ex-r.b span{font-size:clamp(17px,1.7vw,22px);font-weight:500;color:var(--sub);line-height:1.7}
+.ex-r.a i{color:var(--ink)}
+.ex-r.a span{font-size:clamp(30px,4.4vw,60px);font-weight:900;line-height:1.35;letter-spacing:.01em}
+.nw{display:inline-block}
+.ex-r p{font-size:15px;color:#4a4740;max-width:620px;line-height:1.95}
 /* works */
 .work{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center;margin-bottom:96px}
 .work:last-of-type{margin-bottom:0}
@@ -163,16 +163,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media (min-width:861px){
  section.s,.hero{min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,5vh,72px) 0}
  .hero{padding-top:clamp(20px,4vh,56px)}
- h1.hl{font-size:min(10.5vw,16vh,150px)}
+ h1.hl{font-size:min(9.2vw,14vh,132px);margin-top:0}
  .hero .sub{font-size:min(1.9vw,3vh,24px)}
- .hero .lead{margin-top:clamp(18px,3.5vh,46px);padding-bottom:clamp(20px,4vh,56px)}
+ .hero>.wrap{flex:1;display:flex;flex-direction:column}
+ .hb{flex:1;display:flex;flex-direction:column;justify-content:center;padding:4vh 0}
+ .hero .row{margin-top:clamp(20px,4.5vh,56px);padding-bottom:0}
+ .ex-r{padding:clamp(18px,4.2vh,44px) 0}
  .sh{margin-bottom:clamp(20px,4vh,52px)}
  .sh .k b{font-size:min(44px,5.5vh)}
  .sh h2{font-size:min(3.4vw,5.4vh,44px)}
  .sh p{margin-top:min(14px,2vh);font-size:15px;line-height:1.85}
- .slip{min-height:0;padding:clamp(18px,3vh,30px) 26px}
- .slip .b{margin-top:clamp(18px,4vh,48px)}
- .slip .a{margin-bottom:clamp(18px,4vh,40px)}
  .wk .shot img{max-height:34vh}
  .pt td{padding:min(18px,2vh) 0}
  .pt td.y{font-size:min(28px,3.8vh)}
@@ -193,11 +193,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  section.s,.hero{padding:2.4vh 0}
  .sh{margin-bottom:2.6vh}
  .sh p{font-size:14px;line-height:1.75}
- .slip{padding:2.6vh 22px}
- .slip .b{margin-top:2.6vh;font-size:14px}
- .slip .a{font-size:21px;line-height:1.4}
- .slip .a{margin-bottom:2.4vh}
- .slip .n{font-size:12.5px;padding-top:1.2vh}
  .wk .shot img{max-height:24vh}
  .wt{margin-top:1.6vh}.wt .no{font-size:30px}.wt h3{font-size:19px}
  .wk p{margin:.8vh 0;font-size:13px;line-height:1.7}
@@ -214,7 +209,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .routes a{min-height:0;padding:2.6vh 22px}
  .routes b{font-size:19px;margin:1vh 0}
  .mail{margin-top:1.4vh}
- .hero .lead{margin-top:2.6vh;padding-bottom:3vh}
  .eyebrow{padding-bottom:1.2vh}
  h1.hl{margin-top:0}
  .svc a{padding:1.4vh 14px}
@@ -224,10 +218,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media (min-width:861px) and (max-height:640px){.pt td.m small{font-size:11.5px;line-height:1.4}.pt td{padding:.8vh 0}.pt thead th{padding:.6vh 0}}
 @media (max-width:860px){
  nav a:not(.cta){display:none}
- h1.hl{font-size:min(16.5vw,96px);margin-top:.5em}
+ h1.hl{font-size:min(16.5vw,96px);margin-top:0}
  .hero .sub{font-size:16px}
- .eyebrow>span:last-child,.pcx{display:none}
-   .hero .lead{grid-template-columns:1fr;gap:28px}
+ .eyebrow>span:first-child{display:none}
+   .hero .row{flex-direction:column;align-items:flex-start;gap:28px;margin-top:22px;padding-bottom:64px}
+ .hb{padding-top:40px}
+ .ex-r{grid-template-columns:1fr;gap:6px;padding:26px 0}
+ .ex-r:last-child i{display:none}
  .svc{grid-template-columns:1fr 1fr}
  .svc a{padding:14px 0 14px 14px;border-bottom:1px solid var(--hair)}
  .svc a:nth-child(odd){padding-left:0}
@@ -236,10 +233,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .svc b{font-size:19px}
  section.s{padding:84px 0}
  .sh{grid-template-columns:1fr;gap:10px;margin-bottom:40px}
- .slips{grid-template-columns:1fr}
- .slip{border-right:0;border-bottom:1px solid var(--ink);min-height:0}
- .slip .b{margin-top:36px}
- .slip:last-child{border-bottom:0}
  .wg2,.wg3{grid-template-columns:1fr;gap:48px}
  .work.rev .shot{order:0}
  .about .body{grid-template-columns:1fr;gap:28px}
@@ -264,12 +257,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div></header>
 
 <section class="hero" id="top"><div class="wrap">
- <div class="eyebrow"><span>MORIKAWA YUSUKE — WEB DESIGN<span class="pcx"> &amp; WORDS</span></span><span>中小企業・個人店</span></div>
- <h1 class="hl"><span>飾るより、</span><span>伝える。</span></h1>
- <p class="sub">デザインの前に、言葉に赤を入れる。</p>
- <div class="lead">
-  <p class="bp">中小企業の<wbr>コーポレートサイトから、<wbr>個人で<wbr>営む<wbr>お店の<wbr>ホームページまで。<wbr>見た目を<wbr>飾る<wbr>前に、<wbr>あなたの<wbr>会社や<wbr>お店の<wbr>「一番の<wbr>強み」を<wbr>聞き出して、<wbr>伝わる<wbr>言葉に<wbr>する<wbr>ところから<wbr>始めます。</p>
-  <div class="btns"><a class="btn fill" href="#works">見本を見る　→</a><a class="btn" href="#contact">相談する</a></div>
+ <div class="eyebrow"><span>MORIKAWA YUSUKE — WEB DESIGN<span class="pcx"> &amp; WORDS</span></span><span>ホームページ制作｜中小企業・個人店</span></div>
+ <div class="hb">
+  <h1 class="hl"><span>飾るより、</span><span>伝える。</span></h1>
+  <div class="row"><p class="sub">デザインの前に、言葉に赤を入れる。</p><div class="btns"><a class="btn fill" href="#works">見本を見る　→</a><a class="btn" href="#contact">相談する</a></div></div>
  </div>
  <div class="svc">
   <a href="#price"><span>紹介文・<wbr>キャッチコピー</span><b>5,000<i>円〜</i></b></a>
@@ -280,20 +271,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div></section>
 
 <section class="s" id="words"><div class="wrap">
- <div class="sh"><div class="k"><b>01</b>FROM WORDS</div><div><h2>見た目より先に、<br>言葉を直します。</h2><p class="bp">見た目を<wbr>整えるだけなら、<wbr>いまは<wbr>誰にでも<wbr>できます。<wbr>けれど<wbr>「結局<wbr>なにが<wbr>強みなのか」が<wbr>伝わらない<wbr>ページは、<wbr>どれだけ<wbr>飾っても<wbr>素通りされて<wbr>しまいます。<wbr>だから私は、<wbr>お話を<wbr>聞いて、<wbr>言葉に<wbr>赤を<wbr>入れる<wbr>ところから<wbr>始めます。</p></div></div>
- <div class="slips">
-  <div class="slip"><div class="k"><span>製造メーカー</span><span>見本</span></div>
-   <div class="b"><i>飾ると</i>確かな<wbr>技術と<wbr>真心で、<wbr>お客様の<wbr>未来を<wbr>カタチに。</div>
-   <div class="a"><i>伝えると</i>図面がなくても、<br>手描き1枚から<br>試作します。</div>
-   <div class="n">「真心」「未来」は、どの会社にも言えます。先に書くのは、何を頼めるか。</div></div>
-  <div class="slip"><div class="k"><span>古書店</span><span>見本</span></div>
-   <div class="b"><i>飾ると</i>本との<wbr>一期一会が<wbr>紡ぐ、<wbr>心豊かな<wbr>ひととき。</div>
-   <div class="a"><i>伝えると</i>絶版の文庫と、<br>古い料理本が<br>多い店です。</div>
-   <div class="n">雰囲気の言葉より、棚に何があるか。探している人には、それが届きます。</div></div>
-  <div class="slip"><div class="k"><span>あなたの会社・お店</span><span>これから</span></div>
-   <div class="b"><i>飾ると</i>地域に<wbr>寄り添い、<wbr>笑顔を<wbr>つなぐ。</div>
-   <div class="a"><i>伝えると</i>ここを、<br>一緒に<wbr>探します。</div>
-   <div class="n">箇条書きのメモや、雑談のような話からで大丈夫です。それを聞き出すのが、最初の仕事です。</div></div>
+ <div class="sh"><div class="k"><b>01</b>FROM WORDS</div><div><h2><span class="nw">見た目より先に、</span><span class="nw">言葉を直します。</span></h2></div></div>
+ <div class="ex">
+  <div class="ex-r b"><i>飾ると</i><span>確かな<wbr>技術と<wbr>真心で、<wbr>お客様の<wbr>未来を<wbr>カタチに。</span></div>
+  <div class="ex-r a"><i>伝えると</i><span>図面が<wbr>なくても、<br>手描き<wbr>1枚から<wbr>試作します。</span></div>
+  <div class="ex-r"><i></i><p><span class="nw">製造メーカーの見本です。</span><span class="nw">「真心」も「未来」も、</span><span class="nw">どの会社にも言えます。</span><span class="nw">お話を聞いて、</span><span class="nw">あなたの会社だけの一行を</span><span class="nw">見つけるところから始めます。</span></p></div>
  </div>
 </div></section>
 
