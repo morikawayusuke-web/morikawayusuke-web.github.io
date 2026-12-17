@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&text=%E6%A3%AE%E5%B7%9D%E6%82%A0%E4%BB%8B&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0d0d0d;--paper:#fff;--sub:#6a6a6a;--hair:#dcdcdc;--pen:#c62a20;--w:1160px}
+:root{--ink:#0d0d0d;--paper:#fff;--sub:#6a6a6a;--hair:#dcdcdc;--w:1160px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media (min-width:861px){html{scroll-snap-type:y proximity}section.s,.hero{scroll-snap-align:start}}
@@ -26,8 +26,6 @@ img{display:block;max-width:100%}
 /* proofreading mark: thin straight red line, answer in black */
 body{word-break:auto-phrase}
 .bp{word-break:keep-all;overflow-wrap:anywhere}
-.x{text-decoration:line-through;text-decoration-color:var(--pen);text-decoration-thickness:2px;text-decoration-skip-ink:none}
-.u{text-decoration:underline;text-decoration-color:var(--pen);text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-skip-ink:none}
 /* header */
 header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1.5px solid var(--ink)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
@@ -70,7 +68,10 @@ section.s{padding:120px 0;border-bottom:1px solid var(--hair)}
 .slip:last-child{border-right:0}
 .slip .k{font-size:12px;letter-spacing:.12em;color:var(--sub);display:flex;justify-content:space-between}
 .slip .b{margin-top:56px;font-size:15px;font-weight:500;line-height:1.7;color:#6a6a6a}
-.slip .a{font-size:24px;font-weight:900;line-height:1.45;margin:10px 0 32px;word-break:keep-all;overflow-wrap:anywhere}
+.slip .b i,.slip .a i{display:block;font-style:normal;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--sub);margin-bottom:6px}
+.slip .a i{color:var(--ink);margin-bottom:8px}
+.slip .b{word-break:keep-all;overflow-wrap:anywhere}
+.slip .a{font-size:24px;font-weight:900;line-height:1.45;margin:26px 0 32px;word-break:keep-all;overflow-wrap:anywhere}
 .slip .n{margin-top:auto;font-size:13px;color:var(--sub);line-height:1.8;border-top:1px dashed var(--hair);padding-top:12px}
 /* works */
 .work{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center;margin-bottom:96px}
@@ -282,17 +283,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  <div class="sh"><div class="k"><b>01</b>FROM WORDS</div><div><h2>見た目より先に、<br>言葉を直します。</h2><p class="bp">見た目を<wbr>整えるだけなら、<wbr>いまは<wbr>誰にでも<wbr>できます。<wbr>けれど<wbr>「結局<wbr>なにが<wbr>強みなのか」が<wbr>伝わらない<wbr>ページは、<wbr>どれだけ<wbr>飾っても<wbr>素通りされて<wbr>しまいます。<wbr>だから私は、<wbr>お話を<wbr>聞いて、<wbr>言葉に<wbr>赤を<wbr>入れる<wbr>ところから<wbr>始めます。</p></div></div>
  <div class="slips">
   <div class="slip"><div class="k"><span>製造メーカー</span><span>見本</span></div>
-   <div class="b"><span class="x">金属加工・製缶・組立なら当社へ。</span></div>
-   <div class="a">構想を<wbr>カタチにする<wbr>設計力。</div>
-   <div class="n">作業の一覧ではなく、「設計から組立まで一社で」という強みを一言に。</div></div>
+   <div class="b"><i>飾ると</i>確かな<wbr>技術と<wbr>真心で、<wbr>お客様の<wbr>未来を<wbr>カタチに。</div>
+   <div class="a"><i>伝えると</i>図面がなくても、<br>手描き1枚から<br>試作します。</div>
+   <div class="n">「真心」「未来」は、どの会社にも言えます。先に書くのは、何を頼めるか。</div></div>
   <div class="slip"><div class="k"><span>古書店</span><span>見本</span></div>
-   <div class="b"><span class="x">古本の販売・買取をしています。</span></div>
-   <div class="a">探していない<wbr>本に、<br>会いに<wbr>きてください。</div>
-   <div class="n">品ぞろえではなく、「思いがけない一冊に出会う店」という体験を言葉に。</div></div>
+   <div class="b"><i>飾ると</i>本との<wbr>一期一会が<wbr>紡ぐ、<wbr>心豊かな<wbr>ひととき。</div>
+   <div class="a"><i>伝えると</i>絶版の文庫と、<br>古い料理本が<br>多い店です。</div>
+   <div class="n">雰囲気の言葉より、棚に何があるか。探している人には、それが届きます。</div></div>
   <div class="slip"><div class="k"><span>あなたの会社・お店</span><span>これから</span></div>
-   <div class="b">わが社の強みは、<span class="u">うまく言えません。</span></div>
-   <div class="a">ここを、一緒に。</div>
-   <div class="n">箇条書きのメモや、雑談のような話からでも大丈夫です。それを聞き出すのが、最初の仕事です。</div></div>
+   <div class="b"><i>飾ると</i>地域に<wbr>寄り添い、<wbr>笑顔を<wbr>つなぐ。</div>
+   <div class="a"><i>伝えると</i>ここを、<br>一緒に<wbr>探します。</div>
+   <div class="n">箇条書きのメモや、雑談のような話からで大丈夫です。それを聞き出すのが、最初の仕事です。</div></div>
  </div>
 </div></section>
 
